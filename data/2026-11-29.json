@@ -1,10 +1,45 @@
 {
   "date": "2026-11-29",
   "total_feeds": 95,
-  "success_feeds": 86,
-  "total_articles": 3365,
+  "success_feeds": 88,
+  "total_articles": 3472,
   "filtered_articles": 25,
   "articles": [
+    {
+      "title": "The race is not inevitable",
+      "title_display": "The race is not inevitable",
+      "link": "https://ryo.lu/journal/the-race-is-not-inevitable",
+      "pub_date": "2026-11-28T18:20:43.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 146,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "AI",
+        "open source"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "title_display": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "link": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "pub_date": "2026-11-28T18:00:44.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 365,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Donald Knuth",
+        "AI-generated reports",
+        "error bounties"
+      ],
+      "rank": 2
+    },
     {
       "title": "Claude Code sabotage: preliminary benchmarking",
       "title_display": "Claude Code sabotage: preliminary benchmarking",
@@ -13,7 +48,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 322,
+      "hn_points": 853,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -21,7 +56,26 @@
         "Claude",
         "Claude Opus 5.5"
       ],
-      "rank": 1
+      "rank": 3
+    },
+    {
+      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+      "title_display": "Show HN: Luciole Mono – terminal font designed for legibility",
+      "link": "https://scriptor-pro.github.io/luciole-mono/",
+      "pub_date": "2026-11-28T13:10:29.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 128,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Luciole Mono",
+        "Luciole",
+        "JetBrains Mono",
+        "Courier Prime"
+      ],
+      "rank": 4
     },
     {
       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
@@ -31,8 +85,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 133,
-      "score": 26,
+      "hn_points": 235,
+      "score": 29,
       "category": "other",
       "keywords": [
         "Hugging Face",
@@ -40,7 +94,7 @@
         "LLM",
         "malware"
       ],
-      "rank": 2
+      "rank": 5
     },
     {
       "title": "Farewell",
@@ -50,7 +104,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 454,
+      "hn_points": 916,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -59,7 +113,7 @@
         "p-e-w",
         "GitHub"
       ],
-      "rank": 3
+      "rank": 6
     },
     {
       "title": "Knuth: Moratorium on Error Reports",
@@ -69,15 +123,15 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 264,
-      "score": 29,
+      "hn_points": 388,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Donald Knuth",
         "The Art of Computer Programming",
         "LLMs"
       ],
-      "rank": 4
+      "rank": 7
     },
     {
       "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
@@ -96,7 +150,7 @@
         "Unkernel",
         "browser tabs"
       ],
-      "rank": 5
+      "rank": 8
     },
     {
       "title": "9/UX: a Macintosh-inspired desktop for 9front",
@@ -115,7 +169,7 @@
         "Macintosh",
         "Plan 9"
       ],
-      "rank": 6
+      "rank": 9
     }
   ]
 }
