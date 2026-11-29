@@ -1,0 +1,139 @@
+{
+  "date": "2026-11-30",
+  "total_feeds": 95,
+  "success_feeds": 88,
+  "total_articles": 3473,
+  "filtered_articles": 19,
+  "articles": [
+    {
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "title_display": "Nearly 2B credentials exposed in a publicly accessible database",
+      "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "pub_date": "2026-11-29T18:10:44.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 146,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "ExpressVPN",
+        "Have I Been Pwned",
+        "Google",
+        "YubiKey"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Claude can directly insert backdoors in VLMs using weight-space programming",
+      "title_display": "Claude can directly insert backdoors in VLMs using weight-space programming",
+      "link": "https://arxiv.org/abs/2611.27425",
+      "pub_date": "2026-11-29T17:30:43.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 154,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Claude",
+        "VLMs",
+        "weight-space programming",
+        "backdoors"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "The Math Behind Counter-Strike Surfing",
+      "title_display": "The Math Behind Counter-Strike Surfing",
+      "link": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "pub_date": "2026-11-29T16:00:44.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 159,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Counter-Strike",
+        "game physics",
+        "Quake"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Your family should have a shared two-factor authentication code",
+      "title_display": "Your family should have a shared two-factor authentication code",
+      "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "pub_date": "2026-11-29T15:20:43.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 206,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "Two-factor authentication",
+        "TOTP"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "Disk Utility needs loving care and attention",
+      "title_display": "Disk Utility needs loving care and attention",
+      "link": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+      "pub_date": "2026-11-29T13:40:43.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 134,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Disk Utility",
+        "macOS",
+        "Apple",
+        "APFS"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "title_display": "Borland's DOS compilers, rebuilt from their own binaries",
+      "link": "https://github.com/abedegno/borland-reborn",
+      "pub_date": "2026-11-29T13:10:44.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 134,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Borland",
+        "DOS",
+        "compilers",
+        "reverse engineering"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "title_display": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "link": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+      "pub_date": "2026-11-29T09:10:44.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 131,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "M-Vave FM-1",
+        "Open Source",
+        "FM synthesis",
+        "Firmware"
+      ],
+      "rank": 7
+    }
+  ]
+}
