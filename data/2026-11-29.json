@@ -1,10 +1,29 @@
 {
   "date": "2026-11-29",
   "total_feeds": 95,
-  "success_feeds": 88,
-  "total_articles": 3472,
-  "filtered_articles": 25,
+  "success_feeds": 87,
+  "total_articles": 3452,
+  "filtered_articles": 21,
   "articles": [
+    {
+      "title": "PocketBase has moved off GitHub",
+      "title_display": "PocketBase has moved off GitHub",
+      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "pub_date": "2026-11-28T22:50:43.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 273,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "PocketBase",
+        "GitHub",
+        "Microsoft",
+        "BugStage"
+      ],
+      "rank": 1
+    },
     {
       "title": "The race is not inevitable",
       "title_display": "The race is not inevitable",
@@ -20,7 +39,7 @@
         "AI",
         "open source"
       ],
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
@@ -38,7 +57,7 @@
         "AI-generated reports",
         "error bounties"
       ],
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "Claude Code sabotage: preliminary benchmarking",
@@ -56,7 +75,7 @@
         "Claude",
         "Claude Opus 5.5"
       ],
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "Show HN: Luciole Mono – terminal font designed for legibility",
@@ -75,7 +94,7 @@
         "JetBrains Mono",
         "Courier Prime"
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
@@ -94,7 +113,7 @@
         "LLM",
         "malware"
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "Farewell",
@@ -113,7 +132,7 @@
         "p-e-w",
         "GitHub"
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "Knuth: Moratorium on Error Reports",
@@ -131,7 +150,7 @@
         "The Art of Computer Programming",
         "LLMs"
       ],
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
@@ -150,7 +169,7 @@
         "Unkernel",
         "browser tabs"
       ],
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "9/UX: a Macintosh-inspired desktop for 9front",
@@ -169,7 +188,7 @@
         "Macintosh",
         "Plan 9"
       ],
-      "rank": 9
+      "rank": 10
     }
   ]
 }
