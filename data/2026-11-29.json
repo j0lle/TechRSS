@@ -1,10 +1,67 @@
 {
   "date": "2026-11-29",
   "total_feeds": 95,
-  "success_feeds": 87,
-  "total_articles": 3452,
-  "filtered_articles": 21,
+  "success_feeds": 88,
+  "total_articles": 3473,
+  "filtered_articles": 20,
   "articles": [
+    {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "title_display": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "pub_date": "2026-11-29T11:40:44.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 267,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "Google Antigravity",
+        "ACP",
+        "custom-agent",
+        "Google"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "title_display": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "pub_date": "2026-11-29T04:50:43.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 131,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "WordPress",
+        "PHP",
+        "PHP 8.2",
+        "PHP 7.4"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Optimizing Rustc's next trait solver",
+      "title_display": "Optimizing Rustc's next trait solver",
+      "link": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "pub_date": "2026-11-29T03:30:43.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 159,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Rust",
+        "rustc",
+        "trait solver",
+        "logic programming"
+      ],
+      "rank": 3
+    },
     {
       "title": "PocketBase has moved off GitHub",
       "title_display": "PocketBase has moved off GitHub",
@@ -22,7 +79,25 @@
         "Microsoft",
         "BugStage"
       ],
-      "rank": 1
+      "rank": 4
+    },
+    {
+      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+      "title_display": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+      "link": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+      "pub_date": "2026-11-28T22:20:43.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 122,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "PostgreSQL",
+        "PostgreSQL 19",
+        "PostgreSQL 18"
+      ],
+      "rank": 5
     },
     {
       "title": "The race is not inevitable",
@@ -39,7 +114,7 @@
         "AI",
         "open source"
       ],
-      "rank": 2
+      "rank": 6
     },
     {
       "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
@@ -57,7 +132,26 @@
         "AI-generated reports",
         "error bounties"
       ],
-      "rank": 3
+      "rank": 7
+    },
+    {
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "title_display": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "link": "https://github.com/RiccardoSottini/AffrescoUI",
+      "pub_date": "2026-11-28T16:10:29.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 122,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "AffrescoUI",
+        "Clojure",
+        "Emacs",
+        "Lisp"
+      ],
+      "rank": 8
     },
     {
       "title": "Claude Code sabotage: preliminary benchmarking",
@@ -75,7 +169,7 @@
         "Claude",
         "Claude Opus 5.5"
       ],
-      "rank": 4
+      "rank": 9
     },
     {
       "title": "Show HN: Luciole Mono – terminal font designed for legibility",
@@ -94,7 +188,7 @@
         "JetBrains Mono",
         "Courier Prime"
       ],
-      "rank": 5
+      "rank": 10
     },
     {
       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
@@ -113,7 +207,7 @@
         "LLM",
         "malware"
       ],
-      "rank": 6
+      "rank": 11
     },
     {
       "title": "Farewell",
@@ -132,7 +226,7 @@
         "p-e-w",
         "GitHub"
       ],
-      "rank": 7
+      "rank": 12
     },
     {
       "title": "Knuth: Moratorium on Error Reports",
@@ -150,7 +244,7 @@
         "The Art of Computer Programming",
         "LLMs"
       ],
-      "rank": 8
+      "rank": 13
     },
     {
       "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
@@ -169,7 +263,7 @@
         "Unkernel",
         "browser tabs"
       ],
-      "rank": 9
+      "rank": 14
     },
     {
       "title": "9/UX: a Macintosh-inspired desktop for 9front",
@@ -188,7 +282,7 @@
         "Macintosh",
         "Plan 9"
       ],
-      "rank": 10
+      "rank": 15
     }
   ]
 }
