@@ -6,6 +6,25 @@
   "filtered_articles": 19,
   "articles": [
     {
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "title_display": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "pub_date": "2026-11-29T20:40:44.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 183,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Nvidia",
+        "China",
+        "export controls",
+        "GPU"
+      ],
+      "rank": 1
+    },
+    {
       "title": "Nearly 2B credentials exposed in a publicly accessible database",
       "title_display": "Nearly 2B credentials exposed in a publicly accessible database",
       "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
@@ -22,7 +41,7 @@
         "Google",
         "YubiKey"
       ],
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "Claude can directly insert backdoors in VLMs using weight-space programming",
@@ -41,7 +60,7 @@
         "weight-space programming",
         "backdoors"
       ],
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "The Math Behind Counter-Strike Surfing",
@@ -51,15 +70,15 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 159,
-      "score": 27,
+      "hn_points": 263,
+      "score": 29,
       "category": "other",
       "keywords": [
         "Counter-Strike",
         "game physics",
         "Quake"
       ],
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "Your family should have a shared two-factor authentication code",
@@ -69,14 +88,14 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 206,
-      "score": 28,
+      "hn_points": 308,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Two-factor authentication",
         "TOTP"
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "Disk Utility needs loving care and attention",
@@ -95,7 +114,7 @@
         "Apple",
         "APFS"
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "Borland's DOS compilers, rebuilt from their own binaries",
@@ -114,7 +133,7 @@
         "compilers",
         "reverse engineering"
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
@@ -133,7 +152,7 @@
         "FM synthesis",
         "Firmware"
       ],
-      "rank": 7
+      "rank": 8
     }
   ]
 }
