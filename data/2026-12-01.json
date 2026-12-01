@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-01",
+  "total_feeds": 95,
+  "success_feeds": 88,
+  "total_articles": 3476,
+  "filtered_articles": 30,
+  "articles": [
+    {
+      "title": "Advent of Puzzles – an advent calendar with 25 logic puzzles",
+      "title_display": "Advent of Puzzles – an advent calendar with 25 logic puzzles",
+      "link": "https://adventofpuzzles.io/",
+      "pub_date": "2026-12-01T00:40:05.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 131,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Advent of Puzzles",
+        "Advent of Code",
+        "Web Audio"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "title_display": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "pub_date": "2026-11-30T23:10:04.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 180,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "ML-KEM",
+        "ML-DSA",
+        "quantum algorithms",
+        "integral lattices"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "title_display": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "link": "https://cirg.org/statements/1/?dedupe",
+      "pub_date": "2026-11-30T23:00:05.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 397,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Anthropic",
+        "lattice cryptography",
+        "post-quantum cryptography",
+        "CIRG"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "title_display": "Usb2shell: Root on Linux from a USB Plug-In",
+      "link": "https://usb2shell.com/",
+      "pub_date": "2026-11-30T22:30:05.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 120,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "Usb2shell",
+        "Linux",
+        "USB"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "Behringer shuts down its German development center after 37 Years",
+      "title_display": "Behringer shuts down its German development center after 37 Years",
+      "link": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+      "pub_date": "2026-11-30T21:00:05.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 194,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "Behringer",
+        "Germany",
+        "audio hardware",
+        "R&D"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "title_display": "CrowdGPT – A Collaboratively Trained AI",
+      "link": "https://www.crowdgpt.net/",
+      "pub_date": "2026-11-30T20:50:04.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 346,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "CrowdGPT",
+        "Transformer",
+        "distributed training",
+        "Hugging Face"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "iOS on iPod Nano",
+      "title_display": "iOS on iPod Nano",
+      "link": "https://github.com/nfzerox/iOSOniPodNano",
+      "pub_date": "2026-11-30T19:30:05.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 146,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "iOS",
+        "iPod Nano",
+        "Apple",
+        "iPhone"
+      ],
+      "rank": 7
+    },
+    {
+      "title": "A 5090 has more transistors than existed on the planet in 1968",
+      "title_display": "A 5090 has more transistors than existed on the planet in 1968",
+      "link": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+      "pub_date": "2026-11-30T18:50:03.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 337,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Nvidia RTX 5090",
+        "transistors",
+        "DRAM",
+        "NAND flash"
+      ],
+      "rank": 8
+    },
+    {
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "title_display": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "link": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "pub_date": "2026-11-30T15:20:04.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 326,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Linux",
+        "TCP",
+        "cgroups",
+        "NGINX"
+      ],
+      "rank": 9
+    },
+    {
+      "title": "AI is Now Smarter than Me",
+      "title_display": "AI is Now Smarter than Me",
+      "link": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "pub_date": "2026-11-30T13:20:04.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 187,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "AI",
+        "LLM",
+        "George Hotz",
+        "AGI"
+      ],
+      "rank": 10
+    },
+    {
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "title_display": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "link": "https://weights-as-code.pages.dev/",
+      "pub_date": "2026-11-30T13:20:03.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 374,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Gemini 4",
+        "LLM",
+        "weights as code",
+        "gradient descent"
+      ],
+      "rank": 11
+    },
+    {
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "title_display": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "link": "https://github.com/QuixiAI/nvdriver",
+      "pub_date": "2026-11-30T13:00:04.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 779,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Nvdriver",
+        "Nvidia",
+        "Rust",
+        "Linux kernel"
+      ],
+      "rank": 12
+    },
+    {
+      "title": "Roc version 0.1.0, eight years in the making",
+      "title_display": "Roc version 0.1.0, eight years in the making",
+      "link": "https://rtfeldman.com/roc-0.1.0",
+      "pub_date": "2026-11-30T13:00:04.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 365,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Roc",
+        "functional programming",
+        "typed effects",
+        "error handling"
+      ],
+      "rank": 13
+    }
+  ]
+}
