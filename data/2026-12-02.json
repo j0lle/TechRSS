@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-02",
+  "total_feeds": 95,
+  "success_feeds": 88,
+  "total_articles": 3479,
+  "filtered_articles": 31,
+  "articles": [
+    {
+      "title": "GTA 6 and the Weaponization of Copyright",
+      "title_display": "GTA 6 and the Weaponization of Copyright",
+      "link": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+      "pub_date": "2026-12-01T21:30:58.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 168,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Grand Theft Auto VI",
+        "Rockstar Games",
+        "DMCA",
+        "GitHub"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Advent of Code 2026",
+      "title_display": "Advent of Code 2026",
+      "link": "https://adventofcode.com/",
+      "pub_date": "2026-12-01T19:50:57.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 339,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Advent of Code",
+        "LLM",
+        "Claude",
+        "Python"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "title_display": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "link": "https://www.aboutamazon.com/amazon-ergo",
+      "pub_date": "2026-12-01T19:40:58.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 1114,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Amazon Ergo",
+        "Amazon",
+        "AWS",
+        "Amazon Bedrock"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Ty 1.0: an extremely fast Python type checker and language server",
+      "title_display": "Ty 1.0: an extremely fast Python type checker and language server",
+      "link": "https://astral.sh/blog/ty-1.0",
+      "pub_date": "2026-12-01T18:10:59.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 394,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Ty",
+        "Python",
+        "Astral",
+        "Python type checker"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "Claude's 5-minute timer is 23% of your coding bill",
+      "title_display": "Claude's 5-minute timer is 23% of your coding bill",
+      "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "pub_date": "2026-12-01T18:00:59.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 343,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "prompt caching",
+        "Claude Code"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "Anthropic suspended us in the most critical time of the year",
+      "title_display": "Anthropic suspended us in the most critical time of the year",
+      "link": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "pub_date": "2026-12-01T17:20:06.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 335,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "OpenAI",
+        "AWS Bedrock"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "Advent of Code 2026",
+      "title_display": "Advent of Code 2026",
+      "link": "https://adventofcode.com/2026",
+      "pub_date": "2026-12-01T14:00:03.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 455,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Advent of Code",
+        "AI",
+        "Claude",
+        "LLM"
+      ],
+      "rank": 7
+    },
+    {
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "title_display": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "link": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "pub_date": "2026-12-01T12:40:02.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 178,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Squashfs",
+        "Linux kernel",
+        "AI",
+        "LKML"
+      ],
+      "rank": 8
+    },
+    {
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "title_display": "Show HN: A GUI for polishing the text your coding agent writes",
+      "link": "https://draftmux.raine.dev/",
+      "pub_date": "2026-12-01T12:00:05.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 129,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Draftmux",
+        "Claude",
+        "coding agents",
+        "GitHub"
+      ],
+      "rank": 9
+    },
+    {
+      "title": "Hetzner Inference API",
+      "title_display": "Hetzner Inference API",
+      "link": "https://www.hetzner.com/ai/inference-api/",
+      "pub_date": "2026-12-01T09:40:04.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 328,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Hetzner",
+        "Hetzner Inference API",
+        "AI inference",
+        "Kolibri 1"
+      ],
+      "rank": 10
+    },
+    {
+      "title": "Bob's Company",
+      "title_display": "Bob's Company",
+      "link": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "pub_date": "2026-12-01T09:30:05.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 353,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "AI",
+        "software engineers",
+        "Bob"
+      ],
+      "rank": 11
+    },
+    {
+      "title": "C++ Needs to Catch Up, and Fast",
+      "title_display": "C++ Needs to Catch Up, and Fast",
+      "link": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "pub_date": "2026-12-01T08:40:04.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 241,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "C++",
+        "vcpkg",
+        "package management",
+        "C++ standard library"
+      ],
+      "rank": 12
+    }
+  ]
+}
