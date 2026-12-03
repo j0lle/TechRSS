@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-03",
+  "total_feeds": 95,
+  "success_feeds": 88,
+  "total_articles": 3480,
+  "filtered_articles": 38,
+  "articles": [
+    {
+      "title": "AI Adoption Is an Org Design Problem",
+      "title_display": "AI Adoption Is an Org Design Problem",
+      "link": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "pub_date": "2026-12-02T19:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 130,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "AI adoption",
+        "organizational design",
+        "code review",
+        "Proton"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Zig gets improved float parser/formatter",
+      "title_display": "Zig gets improved float parser/formatter",
+      "link": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "pub_date": "2026-12-02T19:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 136,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Zig",
+        "float parsing",
+        "float formatting",
+        "Russ Cox"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "title_display": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "link": "https://8e9f.github.io/amber_eye/",
+      "pub_date": "2026-12-02T18:50:16.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 134,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Amber Eye",
+        "Slay the Spire",
+        "neural network",
+        "Ironclad"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "title_display": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "link": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "pub_date": "2026-12-02T18:30:16.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 170,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Nvidia",
+        "SpaceX",
+        "space-based datacenters",
+        "AI inference"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "Laravel Go",
+      "title_display": "Laravel Go",
+      "link": "https://github.com/laravel/go",
+      "pub_date": "2026-12-02T18:30:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 122,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "Laravel",
+        "Go",
+        "Laravel Go",
+        "PHP"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "Subminute CI",
+      "title_display": "Subminute CI",
+      "link": "https://engineering.moab.com/posts/subminute-ci/",
+      "pub_date": "2026-12-02T18:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 129,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "CI",
+        "Python",
+        "GitHub Actions",
+        "software attestations"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "Objections to \"AI\"",
+      "title_display": "Objections to \"AI\"",
+      "link": "https://eugenrochko.com/robots",
+      "pub_date": "2026-12-02T14:50:12.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 364,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "AI",
+        "LLMs",
+        "AI training",
+        "UBI"
+      ],
+      "rank": 7
+    },
+    {
+      "title": "Don't Trust People Who Talk Like This",
+      "title_display": "Don't Trust People Who Talk Like This",
+      "link": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "pub_date": "2026-12-02T13:30:16.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 854,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "David Ellison",
+        "Hollywood",
+        "IP",
+        "streaming"
+      ],
+      "rank": 8
+    },
+    {
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "title_display": "The Bitter Lesson Ate Your AI Factory",
+      "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "pub_date": "2026-12-02T12:50:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 315,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "The Bitter Lesson",
+        "Claude",
+        "AI agents",
+        "software factories"
+      ],
+      "rank": 9
+    },
+    {
+      "title": "DeepMind's Model for Cancer Therapies",
+      "title_display": "DeepMind's Model for Cancer Therapies",
+      "link": "https://deepmind.google/models/gemma/cellgemma/",
+      "pub_date": "2026-12-02T09:00:12.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 326,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Google DeepMind",
+        "CellGemma",
+        "Gemma",
+        "cancer therapies"
+      ],
+      "rank": 10
+    },
+    {
+      "title": "TinyGo 0.45.0 Released",
+      "title_display": "TinyGo 0.45.0 Released",
+      "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "pub_date": "2026-12-02T05:00:59.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 254,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "TinyGo",
+        "Go",
+        "WebAssembly",
+        "LLVM"
+      ],
+      "rank": 11
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "title_display": "Code-driven AI illustrations are more useful than images from image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "pub_date": "2026-12-02T04:30:59.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 348,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "AI",
+        "image models",
+        "Blender",
+        "kākāpō"
+      ],
+      "rank": 12
+    },
+    {
+      "title": "OpenMono: The open-source mono font",
+      "title_display": "OpenMono: The open-source mono font",
+      "link": "https://openmono.com/",
+      "pub_date": "2026-12-02T04:10:59.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 263,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "OpenMono",
+        "Iosevka",
+        "OpenCode",
+        "Monaspace"
+      ],
+      "rank": 13
+    }
+  ]
+}
