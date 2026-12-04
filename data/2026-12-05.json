@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-05",
+  "total_feeds": 95,
+  "success_feeds": 91,
+  "total_articles": 3538,
+  "filtered_articles": 31,
+  "articles": [
+    {
+      "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+      "title_display": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "pub_date": "2026-12-04T18:20:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 182,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "jailbreaking",
+        "LLM safety"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "title_display": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "link": "https://github.com/weavon/weavon",
+      "pub_date": "2026-12-04T17:40:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 151,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Weavon",
+        "Pandoc",
+        "Rust",
+        "PDF"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "title_display": "Wax: A User-Friendly Syntax for WebAssembly",
+      "link": "https://tarides.com/blog/2026-11-26-wax/",
+      "pub_date": "2026-12-04T16:00:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 150,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "WebAssembly",
+        "Wax",
+        "WAT",
+        "Tarides"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+      "title_display": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+      "link": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+      "pub_date": "2026-12-04T15:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 338,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Steve Rattner",
+        "Bluesky",
+        "United States"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "title_display": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "link": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "pub_date": "2026-12-04T14:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 476,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Social Security numbers",
+        "Reddit",
+        "X",
+        "US banks"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "Got PQC?",
+      "title_display": "Got PQC?",
+      "link": "https://www.gotpqc.com",
+      "pub_date": "2026-12-04T13:30:16.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 182,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Post-Quantum Cryptography",
+        "PQC",
+        "TLS",
+        "HAProxy"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "An OS with no threads: The Actor Model",
+      "title_display": "An OS with no threads: The Actor Model",
+      "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "pub_date": "2026-12-04T10:10:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 244,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "Actor Model",
+        "DBG OS",
+        "microkernel",
+        "message passing"
+      ],
+      "rank": 7
+    }
+  ]
+}
