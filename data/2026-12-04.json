@@ -3,8 +3,84 @@
   "total_feeds": 95,
   "success_feeds": 88,
   "total_articles": 3484,
-  "filtered_articles": 41,
+  "filtered_articles": 31,
   "articles": [
+    {
+      "title": "Future of Software Is Open Source",
+      "title_display": "Future of Software Is Open Source",
+      "link": "https://bexx.io/post/future-of-software-is-open-source/",
+      "pub_date": "2026-12-04T08:10:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 141,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Open Source",
+        "Claude",
+        "Codex",
+        "OpenAI"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "title_display": "Intellectual Debt After Generative AI",
+      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "pub_date": "2026-12-04T08:10:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 182,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Generative AI",
+        "LLMs",
+        "agentic coding",
+        "Claude Code"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "title_display": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "pub_date": "2026-12-04T06:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 218,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "OpenAI",
+        "AI",
+        "Anthropic",
+        "Claude"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "title_display": "Keeping HTTPS Connections Safe in Chrome",
+      "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "pub_date": "2026-12-04T06:10:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 312,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Google Chrome",
+        "Google",
+        "HTTPS",
+        "ECDSA P-256"
+      ],
+      "rank": 4
+    },
     {
       "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
       "title_display": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
@@ -13,8 +89,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 184,
-      "score": 27,
+      "hn_points": 288,
+      "score": 30,
       "category": "other",
       "keywords": [
         "macOS",
@@ -22,7 +98,7 @@
         "Accessibility permission",
         "Full Disk Access"
       ],
-      "rank": 1
+      "rank": 5
     },
     {
       "title": "Redmond WA Police secretly implemented AI mass surveillance",
@@ -41,7 +117,7 @@
         "Washington",
         "AI surveillance"
       ],
-      "rank": 2
+      "rank": 6
     },
     {
       "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
@@ -51,8 +127,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 255,
-      "score": 29,
+      "hn_points": 356,
+      "score": 30,
       "category": "other",
       "keywords": [
         "DeepSeek-v4.1-Flash",
@@ -60,7 +136,7 @@
         "NVIDIA",
         "FP8"
       ],
-      "rank": 3
+      "rank": 7
     },
     {
       "title": "NixOS 26.11 Released",
@@ -79,7 +155,7 @@
         "nixpkgs",
         "Linux"
       ],
-      "rank": 4
+      "rank": 8
     },
     {
       "title": "Rex is now available to everyone",
@@ -98,7 +174,7 @@
         "terminal",
         "libghostty"
       ],
-      "rank": 5
+      "rank": 9
     },
     {
       "title": "Introducing MiniMax M4",
@@ -117,7 +193,7 @@
         "Huawei",
         "GB300"
       ],
-      "rank": 6
+      "rank": 10
     },
     {
       "title": "Laravel for COBOL",
@@ -134,7 +210,7 @@
         "Laravel",
         "COBOL"
       ],
-      "rank": 7
+      "rank": 11
     },
     {
       "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
@@ -153,7 +229,7 @@
         "Nix",
         "GitHub"
       ],
-      "rank": 8
+      "rank": 12
     },
     {
       "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
@@ -163,8 +239,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 131,
-      "score": 26,
+      "hn_points": 233,
+      "score": 29,
       "category": "other",
       "keywords": [
         "ArchLang",
@@ -172,7 +248,7 @@
         "DXF",
         "PDF"
       ],
-      "rank": 9
+      "rank": 13
     },
     {
       "title": "Workers' share of economic pie has slid to less than 50%",
@@ -191,7 +267,7 @@
         "wage inequality",
         "economic inequality"
       ],
-      "rank": 10
+      "rank": 14
     },
     {
       "title": "Transferring Human Thoughts into Qwen",
@@ -210,7 +286,7 @@
         "brain recordings",
         "adapter network"
       ],
-      "rank": 11
+      "rank": 15
     },
     {
       "title": "All Software Sucks",
@@ -227,7 +303,7 @@
         "Suckless",
         "Dynamic linking"
       ],
-      "rank": 12
+      "rank": 16
     },
     {
       "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
@@ -246,7 +322,7 @@
         "compression",
         "decompression"
       ],
-      "rank": 13
+      "rank": 17
     }
   ]
 }
