@@ -1,10 +1,67 @@
 {
   "date": "2026-12-05",
   "total_feeds": 95,
-  "success_feeds": 88,
-  "total_articles": 3484,
-  "filtered_articles": 31,
+  "success_feeds": 91,
+  "total_articles": 3538,
+  "filtered_articles": 41,
   "articles": [
+    {
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "title_display": "What broke when I enabled PQC for Git and SSH",
+      "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "pub_date": "2026-12-05T05:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 133,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Post-Quantum Cryptography",
+        "Git",
+        "SSH",
+        "Apple"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "title_display": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "link": "https://andonlabs.com/evals/mmm-bench",
+      "pub_date": "2026-12-05T05:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 121,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "Andon Labs",
+        "Million-Bench",
+        "AI agents",
+        "LLM"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "title_display": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "pub_date": "2026-12-05T02:10:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 148,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "OpenAI",
+        "smooth four-dimensional Poincaré conjecture",
+        "Khovanov homology",
+        "exotic four-spheres"
+      ],
+      "rank": 3
+    },
     {
       "title": "Measuring model capabilities for pacing the frontier",
       "title_display": "Measuring model capabilities for pacing the frontier",
@@ -22,7 +79,26 @@
         "pretraining loss",
         "frontier models"
       ],
-      "rank": 1
+      "rank": 4
+    },
+    {
+      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "title_display": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+      "pub_date": "2026-12-04T19:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 128,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Darling",
+        "macOS",
+        "Linux",
+        "Steam"
+      ],
+      "rank": 5
     },
     {
       "title": "Our next chapter: Thunderbird Technologies Corporation",
@@ -32,8 +108,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 128,
-      "score": 26,
+      "hn_points": 228,
+      "score": 29,
       "category": "other",
       "keywords": [
         "Thunderbird",
@@ -41,7 +117,7 @@
         "Mozilla",
         "Outlook"
       ],
-      "rank": 2
+      "rank": 6
     },
     {
       "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
@@ -60,7 +136,7 @@
         "jailbreaking",
         "LLM safety"
       ],
-      "rank": 3
+      "rank": 7
     },
     {
       "title": "Icewind Dale",
@@ -77,7 +153,7 @@
         "Icewind Dale",
         "Digital Antiquarian"
       ],
-      "rank": 4
+      "rank": 8
     },
     {
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
@@ -87,8 +163,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 151,
-      "score": 26,
+      "hn_points": 252,
+      "score": 29,
       "category": "other",
       "keywords": [
         "Weavon",
@@ -96,7 +172,7 @@
         "Rust",
         "PDF"
       ],
-      "rank": 5
+      "rank": 9
     },
     {
       "title": "Wax: A User-Friendly Syntax for WebAssembly",
@@ -115,7 +191,7 @@
         "WAT",
         "Tarides"
       ],
-      "rank": 6
+      "rank": 10
     },
     {
       "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
@@ -133,7 +209,7 @@
         "Bluesky",
         "United States"
       ],
-      "rank": 7
+      "rank": 11
     },
     {
       "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
@@ -152,7 +228,7 @@
         "X",
         "US banks"
       ],
-      "rank": 8
+      "rank": 12
     },
     {
       "title": "Got PQC?",
@@ -171,7 +247,7 @@
         "TLS",
         "HAProxy"
       ],
-      "rank": 9
+      "rank": 13
     },
     {
       "title": "An OS with no threads: The Actor Model",
@@ -190,7 +266,7 @@
         "microkernel",
         "message passing"
       ],
-      "rank": 10
+      "rank": 14
     }
   ]
 }
