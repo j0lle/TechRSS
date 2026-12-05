@@ -1,10 +1,48 @@
 {
   "date": "2026-12-05",
   "total_feeds": 95,
-  "success_feeds": 91,
-  "total_articles": 3538,
+  "success_feeds": 88,
+  "total_articles": 3484,
   "filtered_articles": 31,
   "articles": [
+    {
+      "title": "Measuring model capabilities for pacing the frontier",
+      "title_display": "Measuring model capabilities for pacing the frontier",
+      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "pub_date": "2026-12-04T20:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 138,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Anthropic",
+        "perplexity",
+        "pretraining loss",
+        "frontier models"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "title_display": "Our next chapter: Thunderbird Technologies Corporation",
+      "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "pub_date": "2026-12-04T19:10:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 128,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Thunderbird",
+        "Thunderbird Technologies Corporation",
+        "Mozilla",
+        "Outlook"
+      ],
+      "rank": 2
+    },
     {
       "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
       "title_display": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
@@ -13,8 +51,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 182,
-      "score": 27,
+      "hn_points": 282,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Anthropic",
@@ -22,7 +60,24 @@
         "jailbreaking",
         "LLM safety"
       ],
-      "rank": 1
+      "rank": 3
+    },
+    {
+      "title": "Icewind Dale",
+      "title_display": "Icewind Dale",
+      "link": "https://www.filfre.net/2026/12/icewind-dale/",
+      "pub_date": "2026-12-04T17:40:16.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 145,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Icewind Dale",
+        "Digital Antiquarian"
+      ],
+      "rank": 4
     },
     {
       "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
@@ -41,7 +96,7 @@
         "Rust",
         "PDF"
       ],
-      "rank": 2
+      "rank": 5
     },
     {
       "title": "Wax: A User-Friendly Syntax for WebAssembly",
@@ -60,7 +115,7 @@
         "WAT",
         "Tarides"
       ],
-      "rank": 3
+      "rank": 6
     },
     {
       "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
@@ -78,7 +133,7 @@
         "Bluesky",
         "United States"
       ],
-      "rank": 4
+      "rank": 7
     },
     {
       "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
@@ -97,7 +152,7 @@
         "X",
         "US banks"
       ],
-      "rank": 5
+      "rank": 8
     },
     {
       "title": "Got PQC?",
@@ -107,8 +162,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 182,
-      "score": 27,
+      "hn_points": 286,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Post-Quantum Cryptography",
@@ -116,7 +171,7 @@
         "TLS",
         "HAProxy"
       ],
-      "rank": 6
+      "rank": 9
     },
     {
       "title": "An OS with no threads: The Actor Model",
@@ -135,7 +190,7 @@
         "microkernel",
         "message passing"
       ],
-      "rank": 7
+      "rank": 10
     }
   ]
 }
