@@ -1,10 +1,48 @@
 {
   "date": "2026-12-06",
   "total_feeds": 95,
-  "success_feeds": 88,
-  "total_articles": 3484,
-  "filtered_articles": 20,
+  "success_feeds": 91,
+  "total_articles": 3538,
+  "filtered_articles": 23,
   "articles": [
+    {
+      "title": "RSS Still Works",
+      "title_display": "RSS Still Works",
+      "link": "https://toolbox.rss.here.now/",
+      "pub_date": "2026-12-05T21:40:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 208,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "RSS",
+        "JSON Feed",
+        "NetNewsWire",
+        "Newsboat"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "title_display": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "link": "https://dreamstation.systems/personal/dkimdebian.html",
+      "pub_date": "2026-12-05T19:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 136,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "DKIM",
+        "CVE-2008-0166",
+        "Debian OpenSSL bug",
+        "RSA"
+      ],
+      "rank": 2
+    },
     {
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "title_display": "Mistral Vibe: The coding agent for chonky codebases",
@@ -13,8 +51,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 192,
-      "score": 28,
+      "hn_points": 292,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Mistral Vibe",
@@ -22,7 +60,26 @@
         "Le Chat",
         "coding agent"
       ],
-      "rank": 1
+      "rank": 3
+    },
+    {
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "title_display": "OpenEMR Electronic Health Record Platform Under Siege",
+      "link": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "pub_date": "2026-12-05T14:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 127,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "OpenEMR",
+        "SQL injection",
+        "ransomware",
+        "OWASP"
+      ],
+      "rank": 4
     },
     {
       "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
@@ -41,7 +98,7 @@
         "NISTP384",
         "ML-DSA"
       ],
-      "rank": 2
+      "rank": 5
     },
     {
       "title": "Why not rewrite ESLint in Rust?",
@@ -51,15 +108,15 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 125,
-      "score": 26,
+      "hn_points": 228,
+      "score": 29,
       "category": "other",
       "keywords": [
         "ESLint",
         "Rust",
         "JavaScript"
       ],
-      "rank": 3
+      "rank": 6
     },
     {
       "title": "FreeHand",
@@ -69,8 +126,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 269,
-      "score": 29,
+      "hn_points": 369,
+      "score": 30,
       "category": "other",
       "keywords": [
         "FreeHand",
@@ -78,7 +135,7 @@
         "AI agents",
         "agent harness"
       ],
-      "rank": 4
+      "rank": 7
     },
     {
       "title": "California to require businesses to provide customers with human support",
@@ -96,7 +153,7 @@
         "customer support",
         "chatbots"
       ],
-      "rank": 5
+      "rank": 8
     }
   ]
 }
