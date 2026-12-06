@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-07",
+  "total_feeds": 95,
+  "success_feeds": 88,
+  "total_articles": 3473,
+  "filtered_articles": 25,
+  "articles": [
+    {
+      "title": "LLM UI Smells and How to Avoid Them",
+      "title_display": "LLM UI Smells and How to Avoid Them",
+      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "pub_date": "2026-12-06T14:30:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 398,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "LLM",
+        "UI/UX",
+        "AI-generated software"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Minisign 2 Is Here",
+      "title_display": "Minisign 2 Is Here",
+      "link": "https://00f.net/2026/12/04/minisign2/",
+      "pub_date": "2026-12-06T07:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 138,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Minisign",
+        "code signing",
+        "post-quantum cryptography",
+        "SLH-DSA"
+      ],
+      "rank": 2
+    }
+  ]
+}
