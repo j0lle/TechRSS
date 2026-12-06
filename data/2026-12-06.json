@@ -1,10 +1,86 @@
 {
   "date": "2026-12-06",
   "total_feeds": 95,
-  "success_feeds": 91,
-  "total_articles": 3538,
+  "success_feeds": 88,
+  "total_articles": 3473,
   "filtered_articles": 23,
   "articles": [
+    {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "title_display": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "pub_date": "2026-12-06T06:10:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 161,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "OpenSSH",
+        "ML-DSA",
+        "ECDSA P-384",
+        "post-quantum cryptography"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "title_display": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "link": "https://github.com/ActionRetro/nugget-linux",
+      "pub_date": "2026-12-06T01:30:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 121,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "Linux",
+        "Macintosh Plus",
+        "Motorola 68000",
+        "Action Retro"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "The bitter lesson for agent memory",
+      "title_display": "The bitter lesson for agent memory",
+      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "pub_date": "2026-12-06T00:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 281,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "agent memory",
+        "Claude",
+        "Claude Code",
+        "Codex"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "The need for at least a third mobile OS option",
+      "title_display": "The need for at least a third mobile OS option",
+      "link": "https://blog.ovalerio.net/archives/3359",
+      "pub_date": "2026-12-05T23:50:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 280,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Android",
+        "iOS",
+        "Linux",
+        "Google"
+      ],
+      "rank": 4
+    },
     {
       "title": "RSS Still Works",
       "title_display": "RSS Still Works",
@@ -13,8 +89,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 208,
-      "score": 28,
+      "hn_points": 309,
+      "score": 30,
       "category": "other",
       "keywords": [
         "RSS",
@@ -22,7 +98,7 @@
         "NetNewsWire",
         "Newsboat"
       ],
-      "rank": 1
+      "rank": 5
     },
     {
       "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
@@ -41,7 +117,26 @@
         "Debian OpenSSL bug",
         "RSA"
       ],
-      "rank": 2
+      "rank": 6
+    },
+    {
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "title_display": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "pub_date": "2026-12-05T17:30:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 123,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "AI",
+        "social engineering",
+        "consumer vulnerability",
+        "scams"
+      ],
+      "rank": 7
     },
     {
       "title": "Mistral Vibe: The coding agent for chonky codebases",
@@ -51,7 +146,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 292,
+      "hn_points": 399,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -60,7 +155,26 @@
         "Le Chat",
         "coding agent"
       ],
-      "rank": 3
+      "rank": 8
+    },
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "title_display": "OpenAI mcpfs: MCP Filesystem Tools",
+      "link": "https://github.com/openai/mcpfs",
+      "pub_date": "2026-12-05T15:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 122,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "OpenAI",
+        "mcpfs",
+        "Model Context Protocol",
+        "MCP"
+      ],
+      "rank": 9
     },
     {
       "title": "OpenEMR Electronic Health Record Platform Under Siege",
@@ -79,7 +193,7 @@
         "ransomware",
         "OWASP"
       ],
-      "rank": 4
+      "rank": 10
     },
     {
       "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
@@ -98,7 +212,7 @@
         "NISTP384",
         "ML-DSA"
       ],
-      "rank": 5
+      "rank": 11
     },
     {
       "title": "Why not rewrite ESLint in Rust?",
@@ -116,7 +230,7 @@
         "Rust",
         "JavaScript"
       ],
-      "rank": 6
+      "rank": 12
     },
     {
       "title": "FreeHand",
@@ -135,7 +249,7 @@
         "AI agents",
         "agent harness"
       ],
-      "rank": 7
+      "rank": 13
     },
     {
       "title": "California to require businesses to provide customers with human support",
@@ -153,7 +267,7 @@
         "customer support",
         "chatbots"
       ],
-      "rank": 8
+      "rank": 14
     }
   ]
 }
