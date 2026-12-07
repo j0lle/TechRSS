@@ -1,10 +1,66 @@
 {
   "date": "2026-12-07",
   "total_feeds": 95,
-  "success_feeds": 87,
-  "total_articles": 3444,
-  "filtered_articles": 22,
+  "success_feeds": 88,
+  "total_articles": 3474,
+  "filtered_articles": 26,
   "articles": [
+    {
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "title_display": "FreeCAD 26.3 released, moving to three releases a year",
+      "link": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "pub_date": "2026-12-07T04:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 150,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "FreeCAD",
+        "CAD",
+        "GitHub",
+        "OpenSCAD"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "title_display": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "link": "https://chetaslua.github.io/pelican-ride/",
+      "pub_date": "2026-12-07T04:00:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 351,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "HTML",
+        "ASCII art",
+        "<pre>"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "title_display": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "link": "https://github.com/matu6968/open-mt7601u-fw",
+      "pub_date": "2026-12-06T22:50:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 128,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "MediaTek",
+        "MT7601U",
+        "open-mt7601u-fw",
+        "firmware"
+      ],
+      "rank": 3
+    },
     {
       "title": "I Randomly Started Caring About Coconut Water",
       "title_display": "I Randomly Started Caring About Coconut Water",
@@ -13,8 +69,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 277,
-      "score": 29,
+      "hn_points": 381,
+      "score": 30,
       "category": "other",
       "keywords": [
         "coconut water",
@@ -22,7 +78,7 @@
         "Vita Coco",
         "CocoZona"
       ],
-      "rank": 1
+      "rank": 4
     },
     {
       "title": "LLM UI Smells and How to Avoid Them",
@@ -40,7 +96,7 @@
         "UI/UX",
         "AI-generated software"
       ],
-      "rank": 2
+      "rank": 5
     },
     {
       "title": "Minisign 2 Is Here",
@@ -59,7 +115,7 @@
         "post-quantum cryptography",
         "SLH-DSA"
       ],
-      "rank": 3
+      "rank": 6
     }
   ]
 }
