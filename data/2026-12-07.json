@@ -1,10 +1,29 @@
 {
   "date": "2026-12-07",
   "total_feeds": 95,
-  "success_feeds": 88,
-  "total_articles": 3473,
-  "filtered_articles": 25,
+  "success_feeds": 87,
+  "total_articles": 3444,
+  "filtered_articles": 22,
   "articles": [
+    {
+      "title": "I Randomly Started Caring About Coconut Water",
+      "title_display": "I Randomly Started Caring About Coconut Water",
+      "link": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "pub_date": "2026-12-06T18:00:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 277,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "coconut water",
+        "Harmless Harvest",
+        "Vita Coco",
+        "CocoZona"
+      ],
+      "rank": 1
+    },
     {
       "title": "LLM UI Smells and How to Avoid Them",
       "title_display": "LLM UI Smells and How to Avoid Them",
@@ -13,7 +32,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 398,
+      "hn_points": 706,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -21,7 +40,7 @@
         "UI/UX",
         "AI-generated software"
       ],
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "Minisign 2 Is Here",
@@ -40,7 +59,7 @@
         "post-quantum cryptography",
         "SLH-DSA"
       ],
-      "rank": 2
+      "rank": 3
     }
   ]
 }
