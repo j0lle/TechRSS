@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-08",
+  "total_feeds": 95,
+  "success_feeds": 88,
+  "total_articles": 3475,
+  "filtered_articles": 34,
+  "articles": [
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "title_display": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "link": "https://news.ycombinator.com/item?id=50796504",
+      "pub_date": "2026-12-07T23:30:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 102,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "LLMs",
+        "Claude",
+        "AI agents",
+        "ChatGPT"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "title_display": "Ask HN: Is Learning a Waste of Time?",
+      "link": "https://news.ycombinator.com/item?id=50797973",
+      "pub_date": "2026-12-07T23:10:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 186,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "AI",
+        "LLMs",
+        "vibe coding",
+        "software engineering"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Xbox CLI",
+      "title_display": "Xbox CLI",
+      "link": "https://github.com/xbox/cli/blob/main/docs/README.md",
+      "pub_date": "2026-12-07T19:50:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 138,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Xbox CLI",
+        "Xbox",
+        "Microsoft",
+        "GitHub"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "They are vibecoding in the field",
+      "title_display": "They are vibecoding in the field",
+      "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "pub_date": "2026-12-07T18:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 349,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "AI",
+        "vibe coding",
+        "MCP",
+        "LLM"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "GitHub needs collective moderation primitives",
+      "title_display": "GitHub needs collective moderation primitives",
+      "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "pub_date": "2026-12-07T17:20:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 146,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "GitHub",
+        "pull requests",
+        "Claude",
+        "AI agents"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+      "title_display": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+      "link": "https://arxiv.org/abs/2612.07426",
+      "pub_date": "2026-12-07T16:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 136,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "residential proxies",
+        "backhaul infrastructure"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "If you use Tokio, you should override the default allocator",
+      "title_display": "If you use Tokio, you should override the default allocator",
+      "link": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+      "pub_date": "2026-12-07T16:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 122,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "Tokio",
+        "Rust",
+        "jemalloc",
+        "memory allocator"
+      ],
+      "rank": 7
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "title_display": "Lawmakers Probe Data Security at ID Verification Firms",
+      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "pub_date": "2026-12-07T16:10:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 132,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "identity verification",
+        "personal data",
+        "data security",
+        "Login.gov"
+      ],
+      "rank": 8
+    },
+    {
+      "title": "Bento: Take Software Apart",
+      "title_display": "Bento: Take Software Apart",
+      "link": "https://takeitapart.app/",
+      "pub_date": "2026-12-07T15:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 137,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Bento",
+        "Claude",
+        "AI"
+      ],
+      "rank": 9
+    },
+    {
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "title_display": "Materia-UI: A Final Fantasy VII UI component library",
+      "link": "https://www.materia-ui.com/",
+      "pub_date": "2026-12-07T15:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 448,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Materia-UI",
+        "Final Fantasy VII"
+      ],
+      "rank": 10
+    },
+    {
+      "title": "Tesla, SpaceX Call Off Merger Talks",
+      "title_display": "Tesla, SpaceX Call Off Merger Talks",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+      "pub_date": "2026-12-07T13:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 160,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Tesla",
+        "SpaceX",
+        "Elon Musk"
+      ],
+      "rank": 11
+    },
+    {
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "title_display": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "link": "https://wasmdroid.dev/",
+      "pub_date": "2026-12-07T12:20:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 253,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "Android",
+        "WebAssembly",
+        "wasmdroid",
+        "unkernel"
+      ],
+      "rank": 12
+    },
+    {
+      "title": "So all software is free as in money now?",
+      "title_display": "So all software is free as in money now?",
+      "link": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "pub_date": "2026-12-07T12:10:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 330,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Adobe",
+        "LLM",
+        "Claude",
+        "Photoshop"
+      ],
+      "rank": 13
+    },
+    {
+      "title": "The smooth 4D Poincaré conjecture is apparently false",
+      "title_display": "The smooth 4D Poincaré conjecture is apparently false",
+      "link": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "pub_date": "2026-12-07T12:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 126,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "smooth 4D Poincaré conjecture"
+      ],
+      "rank": 14
+    },
+    {
+      "title": "RCE Exploit in TeamViewer",
+      "title_display": "RCE Exploit in TeamViewer",
+      "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "pub_date": "2026-12-07T11:50:12.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 409,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "TeamViewer",
+        "RCE",
+        "CVSS"
+      ],
+      "rank": 15
+    },
+    {
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "title_display": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "link": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "pub_date": "2026-12-07T03:30:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 134,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Sovereign Agents",
+        "AI agents",
+        "CNAS"
+      ],
+      "rank": 16
+    }
+  ]
+}
