@@ -1,10 +1,48 @@
 {
   "date": "2026-12-08",
   "total_feeds": 95,
-  "success_feeds": 88,
-  "total_articles": 3475,
-  "filtered_articles": 34,
+  "success_feeds": 91,
+  "total_articles": 3529,
+  "filtered_articles": 39,
   "articles": [
+    {
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "title_display": "Finding a zero-day RCE in Zoom's custom video codec",
+      "link": "https://mrbruh.com/zoom/",
+      "pub_date": "2026-12-08T04:10:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 181,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Zoom",
+        "RCE",
+        "zero-day",
+        "H.264"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "title_display": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "pub_date": "2026-12-08T02:40:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 246,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "Allstate",
+        "tech outage",
+        "cybersecurity",
+        "SEC"
+      ],
+      "rank": 2
+    },
     {
       "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "title_display": "Ask HN: Is AI \"Skill\" Irrelevant?",
@@ -13,8 +51,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 102,
-      "score": 25,
+      "hn_points": 212,
+      "score": 28,
       "category": "other",
       "keywords": [
         "LLMs",
@@ -22,7 +60,7 @@
         "AI agents",
         "ChatGPT"
       ],
-      "rank": 1
+      "rank": 3
     },
     {
       "title": "Ask HN: Is Learning a Waste of Time?",
@@ -32,8 +70,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 186,
-      "score": 28,
+      "hn_points": 627,
+      "score": 30,
       "category": "other",
       "keywords": [
         "AI",
@@ -41,7 +79,64 @@
         "vibe coding",
         "software engineering"
       ],
-      "rank": 2
+      "rank": 4
+    },
+    {
+      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+      "title_display": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+      "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "pub_date": "2026-12-07T21:50:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 240,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "Linux kernel",
+        "IPv6",
+        "Netfilter",
+        "iptables"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "title_display": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "link": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+      "pub_date": "2026-12-07T21:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 123,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "OpenRouter",
+        "OpenAI",
+        "GPT-4",
+        "GPT-3.5"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "title_display": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "pub_date": "2026-12-07T21:20:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 340,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Linux kernel",
+        "TCP",
+        "IPv4",
+        "IPv6"
+      ],
+      "rank": 7
     },
     {
       "title": "Xbox CLI",
@@ -60,7 +155,7 @@
         "Microsoft",
         "GitHub"
       ],
-      "rank": 3
+      "rank": 8
     },
     {
       "title": "They are vibecoding in the field",
@@ -79,7 +174,7 @@
         "MCP",
         "LLM"
       ],
-      "rank": 4
+      "rank": 9
     },
     {
       "title": "GitHub needs collective moderation primitives",
@@ -98,7 +193,7 @@
         "Claude",
         "AI agents"
       ],
-      "rank": 5
+      "rank": 10
     },
     {
       "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
@@ -115,7 +210,7 @@
         "residential proxies",
         "backhaul infrastructure"
       ],
-      "rank": 6
+      "rank": 11
     },
     {
       "title": "If you use Tokio, you should override the default allocator",
@@ -134,7 +229,7 @@
         "jemalloc",
         "memory allocator"
       ],
-      "rank": 7
+      "rank": 12
     },
     {
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -153,7 +248,7 @@
         "data security",
         "Login.gov"
       ],
-      "rank": 8
+      "rank": 13
     },
     {
       "title": "Bento: Take Software Apart",
@@ -171,7 +266,7 @@
         "Claude",
         "AI"
       ],
-      "rank": 9
+      "rank": 14
     },
     {
       "title": "Materia-UI: A Final Fantasy VII UI component library",
@@ -188,7 +283,7 @@
         "Materia-UI",
         "Final Fantasy VII"
       ],
-      "rank": 10
+      "rank": 15
     },
     {
       "title": "Tesla, SpaceX Call Off Merger Talks",
@@ -206,7 +301,7 @@
         "SpaceX",
         "Elon Musk"
       ],
-      "rank": 11
+      "rank": 16
     },
     {
       "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
@@ -225,7 +320,7 @@
         "wasmdroid",
         "unkernel"
       ],
-      "rank": 12
+      "rank": 17
     },
     {
       "title": "So all software is free as in money now?",
@@ -244,7 +339,7 @@
         "Claude",
         "Photoshop"
       ],
-      "rank": 13
+      "rank": 18
     },
     {
       "title": "The smooth 4D Poincaré conjecture is apparently false",
@@ -260,7 +355,7 @@
       "keywords": [
         "smooth 4D Poincaré conjecture"
       ],
-      "rank": 14
+      "rank": 19
     },
     {
       "title": "RCE Exploit in TeamViewer",
@@ -278,7 +373,7 @@
         "RCE",
         "CVSS"
       ],
-      "rank": 15
+      "rank": 20
     },
     {
       "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
@@ -296,7 +391,7 @@
         "AI agents",
         "CNAS"
       ],
-      "rank": 16
+      "rank": 21
     }
   ]
 }
