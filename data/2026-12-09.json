@@ -2,9 +2,47 @@
   "date": "2026-12-09",
   "total_feeds": 95,
   "success_feeds": 88,
-  "total_articles": 3485,
-  "filtered_articles": 41,
+  "total_articles": 3486,
+  "filtered_articles": 39,
   "articles": [
+    {
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "title_display": "Anneal – Formal verification for Rust programs in Lean 4",
+      "link": "https://github.com/google/anneal",
+      "pub_date": "2026-12-09T03:50:12.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 184,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Anneal",
+        "Rust",
+        "Lean 4",
+        "Google"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "GameStop sells Bitcoin stake for over $300M loss",
+      "title_display": "GameStop sells Bitcoin stake for over $300M loss",
+      "link": "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx",
+      "pub_date": "2026-12-09T00:40:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 162,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "GameStop",
+        "Bitcoin",
+        "covered calls",
+        "Ryan Cohen"
+      ],
+      "rank": 2
+    },
     {
       "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
       "title_display": "Copilot Fusion: #1 among coding agents, at one-third the cost",
@@ -22,7 +60,26 @@
         "GitHub",
         "coding agents"
       ],
-      "rank": 1
+      "rank": 3
+    },
+    {
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "title_display": "Anthropic makes first payment in record £1.1B settlement",
+      "link": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "pub_date": "2026-12-08T16:30:16.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 142,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "copyright",
+        "fair use"
+      ],
+      "rank": 4
     },
     {
       "title": "Australia Post Hacked",
@@ -38,7 +95,7 @@
       "keywords": [
         "Australia Post"
       ],
-      "rank": 2
+      "rank": 5
     },
     {
       "title": "Donald Knuth, Near the End",
@@ -48,7 +105,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 314,
+      "hn_points": 623,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -56,7 +113,7 @@
         "The Art of Computer Programming",
         "Claude"
       ],
-      "rank": 3
+      "rank": 6
     },
     {
       "title": "Updates to R2 Pricing in 2027",
@@ -75,7 +132,7 @@
         "object storage",
         "CDN"
       ],
-      "rank": 4
+      "rank": 7
     },
     {
       "title": "HashiCorp Has Been Breached",
@@ -94,7 +151,7 @@
         "release keys",
         "IBM"
       ],
-      "rank": 5
+      "rank": 8
     },
     {
       "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
@@ -113,7 +170,7 @@
         "text-to-image generation",
         "Z-Image Turbo"
       ],
-      "rank": 6
+      "rank": 9
     }
   ]
 }
