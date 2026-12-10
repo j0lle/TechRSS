@@ -1,10 +1,161 @@
 {
   "date": "2026-12-10",
   "total_feeds": 95,
-  "success_feeds": 88,
-  "total_articles": 3489,
-  "filtered_articles": 38,
+  "success_feeds": 89,
+  "total_articles": 3493,
+  "filtered_articles": 43,
   "articles": [
+    {
+      "title": "Run iOS 27 as an App on Android",
+      "title_display": "Run iOS 27 as an App on Android",
+      "link": "https://github.com/tiann/iDroid",
+      "pub_date": "2026-12-10T05:50:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 201,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "iDroid",
+        "iOS 27",
+        "Android",
+        "GitHub"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+      "title_display": "US draft law that could restrict publication of open weights AI models [pdf]",
+      "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "pub_date": "2026-12-10T05:00:16.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 275,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "SAFE AI Act",
+        "open-weight models",
+        "artificial intelligence",
+        "United States"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "title_display": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "link": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "pub_date": "2026-12-10T04:30:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 140,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Linux",
+        "swap",
+        "zram",
+        "zswap"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "title_display": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "link": "https://github.com/facebookresearch/universal-brain",
+      "pub_date": "2026-12-10T03:00:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 173,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Meta",
+        "Universal Brain Model",
+        "Facebook Research"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "title_display": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "pub_date": "2026-12-10T01:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 147,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Fortinet",
+        "FortiManager",
+        "authentication bypass",
+        "CVSS"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "title_display": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "pub_date": "2026-12-10T00:40:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 147,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Cisco",
+        "Cisco Secure Email Gateway",
+        "CVE-2026-76519",
+        "remote code execution"
+      ],
+      "rank": 6
+    },
+    {
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "title_display": ".NET Framework flaw lets unauthenticated attackers run code",
+      "link": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "pub_date": "2026-12-09T23:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 234,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        ".NET Framework",
+        "ASP.NET",
+        "IIS",
+        "remote code execution"
+      ],
+      "rank": 7
+    },
+    {
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "title_display": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "link": "https://olo-desktop.com/",
+      "pub_date": "2026-12-09T21:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 377,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Olo",
+        "Linux",
+        "BeOS",
+        "Haiku"
+      ],
+      "rank": 8
+    },
     {
       "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
       "title_display": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
@@ -13,8 +164,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 128,
-      "score": 26,
+      "hn_points": 788,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Anthropic",
@@ -22,7 +173,25 @@
         "OpenAI",
         "AI training"
       ],
-      "rank": 1
+      "rank": 9
+    },
+    {
+      "title": "GPUI Has Its Own Repository",
+      "title_display": "GPUI Has Its Own Repository",
+      "link": "https://zed.dev/blog/gpui-own-repository",
+      "pub_date": "2026-12-09T20:50:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 235,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "GPUI",
+        "Zed",
+        "Rust"
+      ],
+      "rank": 10
     },
     {
       "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
@@ -32,8 +201,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 225,
-      "score": 28,
+      "hn_points": 337,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Kimi K3.1 Pro",
@@ -41,7 +210,26 @@
         "UK AI Security Institute",
         "Anthropic"
       ],
-      "rank": 2
+      "rank": 11
+    },
+    {
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "title_display": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "link": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "pub_date": "2026-12-09T20:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 301,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "LibreOffice",
+        "Europe",
+        "Microsoft Office",
+        "tech sovereignty"
+      ],
+      "rank": 12
     },
     {
       "title": "HashiCorp has identified unauthorized access to HCP Terraform",
@@ -51,8 +239,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 246,
-      "score": 29,
+      "hn_points": 348,
+      "score": 30,
       "category": "other",
       "keywords": [
         "HashiCorp",
@@ -60,7 +248,7 @@
         "Terraform Cloud",
         "Terraform"
       ],
-      "rank": 3
+      "rank": 13
     },
     {
       "title": "Anthropic tries to block Claude from being used to crack security systems",
@@ -79,7 +267,7 @@
         "cryptanalysis",
         "GLM 5.3"
       ],
-      "rank": 4
+      "rank": 14
     },
     {
       "title": "SwiftCrossUI",
@@ -98,7 +286,7 @@
         "Skip",
         "SkipUI"
       ],
-      "rank": 5
+      "rank": 15
     },
     {
       "title": "Hetzner threatened to lock out BetterStack",
@@ -117,7 +305,7 @@
         "dedicated servers",
         "cloud hosting"
       ],
-      "rank": 6
+      "rank": 16
     },
     {
       "title": "Theta. The first foundation model of neural networks",
@@ -136,7 +324,7 @@
         "neural networks",
         "VAE"
       ],
-      "rank": 7
+      "rank": 17
     },
     {
       "title": "Building a networking switch ASIC chip",
@@ -155,7 +343,7 @@
         "FPGA",
         "Tiny Tapeout"
       ],
-      "rank": 8
+      "rank": 18
     },
     {
       "title": "The 10 Levels of Shader Math",
@@ -174,7 +362,7 @@
         "Fragment shaders",
         "SDF"
       ],
-      "rank": 9
+      "rank": 19
     },
     {
       "title": "The Intel 8087 chip: logarithm algorithms",
@@ -193,7 +381,7 @@
         "microcode",
         "logarithm algorithms"
       ],
-      "rank": 10
+      "rank": 20
     },
     {
       "title": "Windows Subsystem for macOS",
@@ -212,7 +400,7 @@
         "Windows",
         "macOS"
       ],
-      "rank": 11
+      "rank": 21
     }
   ]
 }
