@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-14",
+  "total_feeds": 95,
+  "success_feeds": 88,
+  "total_articles": 3493,
+  "filtered_articles": 26,
+  "articles": [
+    {
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "title_display": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "pub_date": "2026-12-13T14:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 149,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Echo Dot",
+        "Alexa",
+        "OpenClaw",
+        "Codex"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "First Steps on a New Server",
+      "title_display": "First Steps on a New Server",
+      "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "pub_date": "2026-12-13T14:40:12.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 175,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Ansible",
+        "SSH",
+        "Fail2Ban",
+        "NixOS"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Disappearing White Christmas",
+      "title_display": "Disappearing White Christmas",
+      "link": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "pub_date": "2026-12-13T12:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 269,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "White Christmas",
+        "climate change"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Memory safe C and C++, checked at compile time",
+      "title_display": "Memory safe C and C++, checked at compile time",
+      "link": "https://safe-c-project.github.io/",
+      "pub_date": "2026-12-13T06:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 241,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "Safe C Project",
+        "C",
+        "C++",
+        "memory safety"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "title_display": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "pub_date": "2026-12-13T04:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 144,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Electromagnetic Fault Injection",
+        "Bosch Smart Home",
+        "Firmware Extraction",
+        "EMFI"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "title_display": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+      "pub_date": "2026-12-13T02:30:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 123,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "S-Transistors",
+        "graphene",
+        "superconducting transistors",
+        "quantum computing"
+      ],
+      "rank": 6
+    }
+  ]
+}
