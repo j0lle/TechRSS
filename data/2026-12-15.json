@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-15",
+  "total_feeds": 95,
+  "success_feeds": 89,
+  "total_articles": 3571,
+  "filtered_articles": 38,
+  "articles": [
+    {
+      "title": "I got hacked and now treat local security with more care",
+      "title_display": "I got hacked and now treat local security with more care",
+      "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "pub_date": "2026-12-14T22:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 197,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "OpenRouter",
+        "LLM agents",
+        "API keys",
+        "Pi"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "title_display": "Unauthorized access to the information system of France's Ministry of Finance",
+      "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "pub_date": "2026-12-14T22:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 138,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "France Ministry of Finance",
+        "Directorate-General of the Treasury",
+        "Microsoft"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Technical Review at Oxide",
+      "title_display": "Technical Review at Oxide",
+      "link": "https://rfd.shared.oxide.computer/rfd/0801",
+      "pub_date": "2026-12-14T22:00:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 284,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Oxide Computer",
+        "code review",
+        "LLM",
+        "AI"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "MacBook can feel what you type: read keystrokes from the built-in motion sensor",
+      "title_display": "MacBook can feel what you type: read keystrokes from the built-in motion sensor",
+      "link": "https://github.com/ds-kimi/keytremor",
+      "pub_date": "2026-12-14T21:20:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 240,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "MacBook",
+        "KeyTremor",
+        "motion sensor",
+        "keystroke inference"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "title_display": "I cut GTA Online loading times by 70% (2021)",
+      "link": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "pub_date": "2026-12-14T18:40:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 190,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "GTA Online",
+        "Rockstar Games",
+        "Grand Theft Auto V",
+        "JSON"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "title_display": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "link": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "pub_date": "2026-12-14T17:40:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 170,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Kryptos Logic",
+        "Predator spyware",
+        "zero-day vulnerabilities"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "title_display": "Show HN: Grad – open-source post-training stack for developers",
+      "link": "https://github.com/gradiated/grad",
+      "pub_date": "2026-12-14T17:40:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 126,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Grad",
+        "post-training",
+        "LLM",
+        "GPU"
+      ],
+      "rank": 7
+    },
+    {
+      "title": "GPUI Kit 1.0",
+      "title_display": "GPUI Kit 1.0",
+      "link": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+      "pub_date": "2026-12-14T15:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 122,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "GPUI Kit",
+        "GPUI",
+        "Rust",
+        "Longbridge"
+      ],
+      "rank": 8
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "title_display": "DeepSeek-v4.1-Flash-1214",
+      "link": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "pub_date": "2026-12-14T12:50:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 1970,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "DeepSeek-V4.1-Flash-1214",
+        "DeepSeek",
+        "Hugging Face",
+        "SWE-sweep"
+      ],
+      "rank": 9
+    },
+    {
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "title_display": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "link": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "pub_date": "2026-12-14T12:20:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 1554,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "GitHub Sponsors",
+        "GitHub",
+        "Microsoft",
+        "open source"
+      ],
+      "rank": 10
+    },
+    {
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "title_display": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "pub_date": "2026-12-14T12:00:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 344,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Google Antigravity CLI",
+        "Google",
+        "AI agents",
+        "SSD wear"
+      ],
+      "rank": 11
+    }
+  ]
+}
