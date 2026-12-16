@@ -1,10 +1,103 @@
 {
   "date": "2026-12-16",
   "total_feeds": 95,
-  "success_feeds": 84,
-  "total_articles": 3471,
-  "filtered_articles": 46,
+  "success_feeds": 89,
+  "total_articles": 3576,
+  "filtered_articles": 42,
   "articles": [
+    {
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "title_display": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "link": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "pub_date": "2026-12-16T10:00:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 143,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "North Korea",
+        "crypto theft",
+        "Binance"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "I don't want to brag but I solved cell phones in the classroom",
+      "title_display": "I don't want to brag but I solved cell phones in the classroom",
+      "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "pub_date": "2026-12-16T07:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 317,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "cell phones",
+        "phone hotel",
+        "classroom phone bans"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "title_display": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "link": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "pub_date": "2026-12-16T06:10:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 126,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Elliptic Curve Discrete Logarithm Problem",
+        "elliptic curve cryptography",
+        "Kaiyi Zhang",
+        "Pollard's rho"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "AI Attack Tools Are Making Margin Calls on Tech Debt",
+      "title_display": "AI Attack Tools Are Making Margin Calls on Tech Debt",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "pub_date": "2026-12-16T03:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 238,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "AI agents",
+        "LLMs",
+        "technical debt",
+        "cybersecurity"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "Way faster lossless compression with LLMs",
+      "title_display": "Way faster lossless compression with LLMs",
+      "link": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "pub_date": "2026-12-16T02:30:12.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 126,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "LLMs",
+        "lossless compression",
+        "Voyage AI",
+        "Transformer"
+      ],
+      "rank": 5
+    },
     {
       "title": "Ask HN: Is Hacker News getting slower?",
       "title_display": "Ask HN: Is Hacker News getting slower?",
@@ -22,7 +115,7 @@
         "API",
         "BigQuery"
       ],
-      "rank": 1
+      "rank": 6
     },
     {
       "title": "Ask HN: Are you using your co-workers vibecoded tools?",
@@ -32,8 +125,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 167,
-      "score": 27,
+      "hn_points": 368,
+      "score": 30,
       "category": "other",
       "keywords": [
         "vibe coding",
@@ -41,7 +134,26 @@
         "internal tools",
         "MCP"
       ],
-      "rank": 2
+      "rank": 7
+    },
+    {
+      "title": "Sprites 2",
+      "title_display": "Sprites 2",
+      "link": "https://docs.fly.io/sprites/sprites-2/overview",
+      "pub_date": "2026-12-15T18:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 139,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Fly.io",
+        "Sprites 2",
+        "coding agents",
+        "Fly Machines"
+      ],
+      "rank": 8
     },
     {
       "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
@@ -51,8 +163,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 131,
-      "score": 26,
+      "hn_points": 231,
+      "score": 29,
       "category": "other",
       "keywords": [
         "Go",
@@ -60,7 +172,7 @@
         "OpenAI",
         "SDK"
       ],
-      "rank": 3
+      "rank": 9
     },
     {
       "title": "Fibmalloc, the new fastest general-purpose memory allocator",
@@ -79,7 +191,7 @@
         "memory allocator",
         "TCMalloc"
       ],
-      "rank": 4
+      "rank": 10
     },
     {
       "title": "ZRuby: A Ruby Implementation in Zig",
@@ -89,8 +201,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 136,
-      "score": 26,
+      "hn_points": 237,
+      "score": 29,
       "category": "other",
       "keywords": [
         "ZRuby",
@@ -98,7 +210,7 @@
         "Zig",
         "Aaron Patterson"
       ],
-      "rank": 5
+      "rank": 11
     },
     {
       "title": "ChatGPT: Chat, Work and Codex now share usage limits",
@@ -117,7 +229,7 @@
         "Codex",
         "Gemini"
       ],
-      "rank": 6
+      "rank": 12
     },
     {
       "title": "Researcher releases iOS zero-day after no response from Apple",
@@ -127,7 +239,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 1764,
+      "hn_points": 2080,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -136,7 +248,7 @@
         "zero-day",
         "hotd0g"
       ],
-      "rank": 7
+      "rank": 13
     },
     {
       "title": "Ask HN: How do I stop getting dumber",
@@ -155,7 +267,7 @@
         "GitHub Copilot",
         "Neuralink"
       ],
-      "rank": 8
+      "rank": 14
     },
     {
       "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
@@ -173,7 +285,7 @@
         "albatross",
         "Hawaiian Islands"
       ],
-      "rank": 9
+      "rank": 15
     },
     {
       "title": "Beal's Conjecture Solved [pdf]",
@@ -191,7 +303,7 @@
         "OpenAI",
         "Fermat's Last Theorem"
       ],
-      "rank": 10
+      "rank": 16
     },
     {
       "title": "Kill Your Darlings: Your Network Edge Needs to Go",
@@ -210,7 +322,7 @@
         "BeyondCorp",
         "VPN"
       ],
-      "rank": 11
+      "rank": 17
     }
   ]
 }
