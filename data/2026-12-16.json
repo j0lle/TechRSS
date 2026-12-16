@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-16",
+  "total_feeds": 95,
+  "success_feeds": 84,
+  "total_articles": 3471,
+  "filtered_articles": 46,
+  "articles": [
+    {
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "title_display": "Ask HN: Is Hacker News getting slower?",
+      "link": "https://news.ycombinator.com/item?id=50910683",
+      "pub_date": "2026-12-15T21:50:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 160,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Hacker News",
+        "Cloudflare",
+        "API",
+        "BigQuery"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "title_display": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "link": "https://news.ycombinator.com/item?id=50908326",
+      "pub_date": "2026-12-15T19:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 167,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "vibe coding",
+        "LLMs",
+        "internal tools",
+        "MCP"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "title_display": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "link": "https://jo3-l.dev/posts/chonky-sdk/",
+      "pub_date": "2026-12-15T18:00:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 131,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Go",
+        "Anthropic",
+        "OpenAI",
+        "SDK"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "title_display": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "link": "https://github.com/rfgplk/fibmalloc",
+      "pub_date": "2026-12-15T17:40:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 133,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Fibmalloc",
+        "C++23",
+        "memory allocator",
+        "TCMalloc"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "title_display": "ZRuby: A Ruby Implementation in Zig",
+      "link": "https://github.com/tenderlove/zruby",
+      "pub_date": "2026-12-15T17:20:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 136,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "ZRuby",
+        "Ruby",
+        "Zig",
+        "Aaron Patterson"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "title_display": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "pub_date": "2026-12-15T17:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 141,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "ChatGPT",
+        "OpenAI",
+        "Codex",
+        "Gemini"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "title_display": "Researcher releases iOS zero-day after no response from Apple",
+      "link": "https://github.com/lostfnm/hotd0g",
+      "pub_date": "2026-12-15T16:10:16.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 1764,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Apple",
+        "iOS",
+        "zero-day",
+        "hotd0g"
+      ],
+      "rank": 7
+    },
+    {
+      "title": "Ask HN: How do I stop getting dumber",
+      "title_display": "Ask HN: How do I stop getting dumber",
+      "link": "https://news.ycombinator.com/item?id=50906074",
+      "pub_date": "2026-12-15T16:10:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 379,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "AI",
+        "Claude",
+        "GitHub Copilot",
+        "Neuralink"
+      ],
+      "rank": 8
+    },
+    {
+      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "title_display": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "link": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+      "pub_date": "2026-12-15T13:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 132,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Wisdom",
+        "albatross",
+        "Hawaiian Islands"
+      ],
+      "rank": 9
+    },
+    {
+      "title": "Beal's Conjecture Solved [pdf]",
+      "title_display": "Beal's Conjecture Solved [pdf]",
+      "link": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "pub_date": "2026-12-15T09:00:16.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 149,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Beal's Conjecture",
+        "OpenAI",
+        "Fermat's Last Theorem"
+      ],
+      "rank": 10
+    },
+    {
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "title_display": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "link": "https://taggart-tech.com/edge/",
+      "pub_date": "2026-12-15T03:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 132,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Zero Trust",
+        "WireGuard",
+        "BeyondCorp",
+        "VPN"
+      ],
+      "rank": 11
+    }
+  ]
+}
