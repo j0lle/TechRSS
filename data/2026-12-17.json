@@ -2,9 +2,66 @@
   "date": "2026-12-17",
   "total_feeds": 95,
   "success_feeds": 89,
-  "total_articles": 3581,
+  "total_articles": 3582,
   "filtered_articles": 44,
   "articles": [
+    {
+      "title": "Xorg-Server 26.1.0",
+      "title_display": "Xorg-Server 26.1.0",
+      "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+      "pub_date": "2026-12-16T21:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 133,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Xorg-Server",
+        "X.Org",
+        "X11",
+        "XQuartz"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "title_display": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "pub_date": "2026-12-16T20:00:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 263,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "iOS",
+        "Apple",
+        "CVE-2026-86990",
+        "CMCapture"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "title_display": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "pub_date": "2026-12-16T19:40:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 184,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Redis",
+        "AWS KMS",
+        "AWS CloudHSM",
+        "GitHub Actions"
+      ],
+      "rank": 3
+    },
     {
       "title": "Opensky – The best open-source alternative to OpenAI Skydive",
       "title_display": "Opensky – The best open-source alternative to OpenAI Skydive",
@@ -22,7 +79,7 @@
         "OpenAI",
         "Electron"
       ],
-      "rank": 1
+      "rank": 4
     },
     {
       "title": "Micron and Apple expand partnership with American-made memory",
@@ -41,7 +98,7 @@
         "LPDDR5X",
         "DRAM"
       ],
-      "rank": 2
+      "rank": 5
     },
     {
       "title": "Decoupling the Unix Dynamic Linker from the C Library",
@@ -60,7 +117,7 @@
         "glibc",
         "musl"
       ],
-      "rank": 3
+      "rank": 6
     },
     {
       "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
@@ -79,7 +136,7 @@
         "CT",
         "LLM"
       ],
-      "rank": 4
+      "rank": 7
     }
   ]
 }
