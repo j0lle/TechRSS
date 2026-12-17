@@ -1,10 +1,29 @@
 {
   "date": "2026-12-18",
   "total_feeds": 95,
-  "success_feeds": 87,
-  "total_articles": 3532,
-  "filtered_articles": 36,
+  "success_feeds": 89,
+  "total_articles": 3585,
+  "filtered_articles": 41,
   "articles": [
+    {
+      "title": "1Password Autofill Leaked Name, Email and Card Digits",
+      "title_display": "1Password Autofill Leaked Name, Email and Card Digits",
+      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "pub_date": "2026-12-17T19:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 171,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "1Password",
+        "autofill",
+        "browser extension",
+        "KeePass"
+      ],
+      "rank": 1
+    },
     {
       "title": "USB Lidar",
       "title_display": "USB Lidar",
@@ -21,7 +40,7 @@
         "VL53L9",
         "time-of-flight sensor"
       ],
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
@@ -40,7 +59,7 @@
         "Electron",
         "TypeScript"
       ],
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
@@ -59,7 +78,7 @@
         "command injection",
         "shell escaping"
       ],
-      "rank": 3
+      "rank": 4
     }
   ]
 }
