@@ -1,10 +1,105 @@
 {
   "date": "2026-12-17",
   "total_feeds": 95,
-  "success_feeds": 89,
-  "total_articles": 3582,
+  "success_feeds": 87,
+  "total_articles": 3531,
   "filtered_articles": 44,
   "articles": [
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "title_display": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "pub_date": "2026-12-17T02:10:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 138,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "PgBouncer",
+        "PostgreSQL",
+        "CVE",
+        "MD5"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "title_display": "Linux privilege escalation on every kernel from v4.20",
+      "link": "https://seclists.org/oss-sec/2026/q4/1214",
+      "pub_date": "2026-12-17T01:10:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 313,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Linux",
+        "Linux kernel",
+        "privilege escalation",
+        "kTLS"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "title_display": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "link": "https://wisdomtable.ai/",
+      "pub_date": "2026-12-17T00:30:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 265,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "Wisdom Table",
+        "Claude",
+        "Cloudflare Workers",
+        "GitHub Pages"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Upcoming Critical PHP Security Release",
+      "title_display": "Upcoming Critical PHP Security Release",
+      "link": "https://www.php.net/archive/2026.php",
+      "pub_date": "2026-12-16T23:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 240,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "PHP",
+        "Nextcloud",
+        "Ubuntu",
+        "Tailscale"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "Muse Ember 1.1",
+      "title_display": "Muse Ember 1.1",
+      "link": "https://dev.meta.ai/models/muse-ember",
+      "pub_date": "2026-12-16T21:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 131,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Muse Ember 1.1",
+        "Meta",
+        "AI models",
+        "LLM inference"
+      ],
+      "rank": 5
+    },
     {
       "title": "Xorg-Server 26.1.0",
       "title_display": "Xorg-Server 26.1.0",
@@ -22,7 +117,26 @@
         "X11",
         "XQuartz"
       ],
-      "rank": 1
+      "rank": 6
+    },
+    {
+      "title": "SDR32 – A Modern RTL-SDR Alternative",
+      "title_display": "SDR32 – A Modern RTL-SDR Alternative",
+      "link": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+      "pub_date": "2026-12-16T20:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 151,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "SDR32",
+        "RTL-SDR",
+        "software-defined radio",
+        "CH32V467"
+      ],
+      "rank": 7
     },
     {
       "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
@@ -32,8 +146,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 263,
-      "score": 29,
+      "hn_points": 368,
+      "score": 30,
       "category": "other",
       "keywords": [
         "iOS",
@@ -41,7 +155,7 @@
         "CVE-2026-86990",
         "CMCapture"
       ],
-      "rank": 2
+      "rank": 8
     },
     {
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
@@ -51,8 +165,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 184,
-      "score": 27,
+      "hn_points": 284,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Redis",
@@ -60,7 +174,7 @@
         "AWS CloudHSM",
         "GitHub Actions"
       ],
-      "rank": 3
+      "rank": 9
     },
     {
       "title": "Opensky – The best open-source alternative to OpenAI Skydive",
@@ -79,7 +193,7 @@
         "OpenAI",
         "Electron"
       ],
-      "rank": 4
+      "rank": 10
     },
     {
       "title": "Micron and Apple expand partnership with American-made memory",
@@ -98,7 +212,7 @@
         "LPDDR5X",
         "DRAM"
       ],
-      "rank": 5
+      "rank": 11
     },
     {
       "title": "Decoupling the Unix Dynamic Linker from the C Library",
@@ -117,7 +231,7 @@
         "glibc",
         "musl"
       ],
-      "rank": 6
+      "rank": 12
     },
     {
       "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
@@ -136,7 +250,7 @@
         "CT",
         "LLM"
       ],
-      "rank": 7
+      "rank": 13
     }
   ]
 }
