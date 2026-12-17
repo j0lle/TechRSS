@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-18",
+  "total_feeds": 95,
+  "success_feeds": 87,
+  "total_articles": 3532,
+  "filtered_articles": 36,
+  "articles": [
+    {
+      "title": "USB Lidar",
+      "title_display": "USB Lidar",
+      "link": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+      "pub_date": "2026-12-17T16:20:16.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 129,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "USB LiDAR",
+        "VL53L9",
+        "time-of-flight sensor"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "title_display": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "link": "https://opencode.ai/changelog/v2.6.0",
+      "pub_date": "2026-12-17T15:20:12.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 461,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "OpenCode",
+        "Rust",
+        "Electron",
+        "TypeScript"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "title_display": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "pub_date": "2026-12-17T14:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 148,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "PHP",
+        "CVE-2026-128988",
+        "command injection",
+        "shell escaping"
+      ],
+      "rank": 3
+    }
+  ]
+}
