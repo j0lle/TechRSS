@@ -1,10 +1,29 @@
 {
   "date": "2026-12-18",
   "total_feeds": 95,
-  "success_feeds": 88,
-  "total_articles": 3555,
-  "filtered_articles": 35,
+  "success_feeds": 89,
+  "total_articles": 3581,
+  "filtered_articles": 39,
   "articles": [
+    {
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "title_display": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "link": "https://github.com/jonathanmuller/NoModem",
+      "pub_date": "2026-12-18T07:00:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 223,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "NoModem",
+        "ESP32-S3",
+        "LTE",
+        "SDR"
+      ],
+      "rank": 1
+    },
     {
       "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
       "title_display": "9.6 CVE in RedHat's Keycloak actively being exploited",
@@ -13,8 +32,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 240,
-      "score": 29,
+      "hn_points": 344,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Keycloak",
@@ -22,7 +41,26 @@
         "CVE-2026-127227",
         "identity brokering"
       ],
-      "rank": 1
+      "rank": 2
+    },
+    {
+      "title": "Mojo v1.3.0 Release",
+      "title_display": "Mojo v1.3.0 Release",
+      "link": "https://mojolang.org/releases/v1.3.0/",
+      "pub_date": "2026-12-17T19:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 137,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Mojo",
+        "Mojo v1.3.0",
+        "Python",
+        "GPU programming"
+      ],
+      "rank": 3
     },
     {
       "title": "1Password Autofill Leaked Name, Email and Card Digits",
@@ -41,7 +79,7 @@
         "browser extension",
         "KeePass"
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "title": "1Password incident fake interview to production in 21 minutes",
@@ -60,7 +98,7 @@
         "GitHub CLI",
         "SSH"
       ],
-      "rank": 3
+      "rank": 5
     },
     {
       "title": "USB Lidar",
@@ -78,7 +116,7 @@
         "VL53L9",
         "time-of-flight sensor"
       ],
-      "rank": 4
+      "rank": 6
     },
     {
       "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
@@ -97,7 +135,7 @@
         "Electron",
         "TypeScript"
       ],
-      "rank": 5
+      "rank": 7
     },
     {
       "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
@@ -116,7 +154,7 @@
         "command injection",
         "shell escaping"
       ],
-      "rank": 6
+      "rank": 8
     }
   ]
 }
