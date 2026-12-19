@@ -1,10 +1,67 @@
 {
   "date": "2026-12-20",
   "total_feeds": 95,
-  "success_feeds": 86,
-  "total_articles": 3504,
-  "filtered_articles": 26,
+  "success_feeds": 89,
+  "total_articles": 3585,
+  "filtered_articles": 23,
   "articles": [
+    {
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "title_display": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+      "pub_date": "2026-12-19T17:10:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 166,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "YouTube",
+        "self-hosting",
+        "video streaming",
+        "Jeff Geerling"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "title_display": "Mitnc – MIT for everyone except Anthropic license",
+      "link": "https://github.com/the-shop/mitnc",
+      "pub_date": "2026-12-19T16:40:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 697,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Mitnc",
+        "MIT License",
+        "Anthropic",
+        "Claude"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+      "title_display": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+      "link": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+      "pub_date": "2026-12-19T15:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 200,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "turtles",
+        "Citarella",
+        "turtle soup",
+        "Upper West Side"
+      ],
+      "rank": 3
+    },
     {
       "title": "Gitlab.com now supports post-quantum SSH keys",
       "title_display": "Gitlab.com now supports post-quantum SSH keys",
@@ -22,7 +79,7 @@
         "post-quantum cryptography",
         "ML-DSA-44"
       ],
-      "rank": 1
+      "rank": 4
     }
   ]
 }
