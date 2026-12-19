@@ -1,10 +1,48 @@
 {
   "date": "2026-12-20",
   "total_feeds": 95,
-  "success_feeds": 89,
-  "total_articles": 3585,
-  "filtered_articles": 23,
+  "success_feeds": 92,
+  "total_articles": 3639,
+  "filtered_articles": 24,
   "articles": [
+    {
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "title_display": "1Password to stop using Linux devices after fake job interview led to breach",
+      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "pub_date": "2026-12-19T19:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 185,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "1Password",
+        "Linux",
+        "MDM",
+        "SSH"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "title_display": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "link": "https://news.ycombinator.com/item?id=50968353",
+      "pub_date": "2026-12-19T19:00:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 553,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Opus 5.5",
+        "AI safeguards"
+      ],
+      "rank": 2
+    },
     {
       "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
       "title_display": "Self-hosting your own media considered harmful according to YouTube (2025)",
@@ -22,7 +60,7 @@
         "video streaming",
         "Jeff Geerling"
       ],
-      "rank": 1
+      "rank": 3
     },
     {
       "title": "Mitnc – MIT for everyone except Anthropic license",
@@ -41,7 +79,7 @@
         "Anthropic",
         "Claude"
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
@@ -60,7 +98,7 @@
         "turtle soup",
         "Upper West Side"
       ],
-      "rank": 3
+      "rank": 5
     },
     {
       "title": "Gitlab.com now supports post-quantum SSH keys",
@@ -70,8 +108,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 170,
-      "score": 27,
+      "hn_points": 272,
+      "score": 29,
       "category": "other",
       "keywords": [
         "GitLab",
@@ -79,7 +117,7 @@
         "post-quantum cryptography",
         "ML-DSA-44"
       ],
-      "rank": 4
+      "rank": 6
     }
   ]
 }
