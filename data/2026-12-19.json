@@ -1,10 +1,48 @@
 {
   "date": "2026-12-19",
   "total_feeds": 95,
-  "success_feeds": 88,
-  "total_articles": 3552,
+  "success_feeds": 91,
+  "total_articles": 3616,
   "filtered_articles": 29,
   "articles": [
+    {
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "title_display": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "link": "https://github.com/V3sr/chonk.cpp",
+      "pub_date": "2026-12-18T20:40:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 162,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "chonk.cpp",
+        "Mistral 5 Nano",
+        "RTX 3090",
+        "llama.cpp"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "title_display": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "pub_date": "2026-12-18T18:10:16.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 139,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Gemma 4",
+        "LiteRT",
+        "Google",
+        "Apple Neural Engine"
+      ],
+      "rank": 2
+    },
     {
       "title": "Anna's Archive Torrent Swarm Triage",
       "title_display": "Anna's Archive Torrent Swarm Triage",
@@ -13,8 +51,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 148,
-      "score": 26,
+      "hn_points": 561,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Anna's Archive",
@@ -22,7 +60,7 @@
         "torrent swarm",
         "digital preservation"
       ],
-      "rank": 1
+      "rank": 3
     },
     {
       "title": "Anthropic's Rattle Language",
@@ -32,8 +70,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 271,
-      "score": 29,
+      "hn_points": 431,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Rattle",
@@ -41,7 +79,26 @@
         "Rust",
         "Ant"
       ],
-      "rank": 2
+      "rank": 4
+    },
+    {
+      "title": "The Future of Libjpeg-Turbo",
+      "title_display": "The Future of Libjpeg-Turbo",
+      "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "pub_date": "2026-12-18T16:00:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 231,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "libjpeg-turbo",
+        "JPEG",
+        "open source",
+        "LLMs"
+      ],
+      "rank": 5
     },
     {
       "title": "Lies, Damned Lies, and AI Benchmarks",
@@ -60,7 +117,7 @@
         "Artificial Analysis",
         "OpenAI"
       ],
-      "rank": 3
+      "rank": 6
     },
     {
       "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
@@ -79,7 +136,7 @@
         "DiverMakeup",
         "Go"
       ],
-      "rank": 4
+      "rank": 7
     },
     {
       "title": "Formally Verifying Signal's Security at the Machine-Code Level",
@@ -98,7 +155,7 @@
         "machine code",
         "assembly"
       ],
-      "rank": 5
+      "rank": 8
     }
   ]
 }
