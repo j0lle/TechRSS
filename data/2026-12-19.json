@@ -1,10 +1,29 @@
 {
   "date": "2026-12-19",
   "total_feeds": 95,
-  "success_feeds": 84,
-  "total_articles": 3477,
+  "success_feeds": 92,
+  "total_articles": 3639,
   "filtered_articles": 32,
   "articles": [
+    {
+      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+      "title_display": "42% of websites that accepted \"Reject all\" still loaded trackers",
+      "link": "https://opendingo.com/research/2026-11-popular-websites",
+      "pub_date": "2026-12-19T06:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 255,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "trackers",
+        "cookie consent",
+        "GDPR",
+        "ePrivacy Directive"
+      ],
+      "rank": 1
+    },
     {
       "title": "Expanding our safeguards on AI research",
       "title_display": "Expanding our safeguards on AI research",
@@ -13,8 +32,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 161,
-      "score": 27,
+      "hn_points": 373,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Anthropic",
@@ -22,7 +41,26 @@
         "Opus",
         "LLM pretraining"
       ],
-      "rank": 1
+      "rank": 2
+    },
+    {
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "title_display": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "pub_date": "2026-12-19T01:50:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 237,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "Cyberpunk 2077",
+        "Linux",
+        "M5 Max",
+        "MacBook Pro"
+      ],
+      "rank": 3
     },
     {
       "title": "GTA VI Now Playable at 30 FPS on Linux",
@@ -41,7 +79,7 @@
         "Vulkan",
         "Rockstar Games"
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "title": "New versions of CockroachDB are going to be closed source",
@@ -60,7 +98,7 @@
         "open source",
         "source code"
       ],
-      "rank": 3
+      "rank": 5
     },
     {
       "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
@@ -70,8 +108,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 154,
-      "score": 27,
+      "hn_points": 255,
+      "score": 29,
       "category": "other",
       "keywords": [
         "Redis",
@@ -79,7 +117,7 @@
         "CI/CD",
         "package signing"
       ],
-      "rank": 4
+      "rank": 6
     },
     {
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
@@ -89,8 +127,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 162,
-      "score": 27,
+      "hn_points": 270,
+      "score": 29,
       "category": "other",
       "keywords": [
         "chonk.cpp",
@@ -98,7 +136,7 @@
         "RTX 3090",
         "llama.cpp"
       ],
-      "rank": 5
+      "rank": 7
     },
     {
       "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
@@ -108,8 +146,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 202,
-      "score": 28,
+      "hn_points": 304,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Swarmholler",
@@ -117,7 +155,7 @@
         "GitHub",
         "ISBN"
       ],
-      "rank": 6
+      "rank": 8
     },
     {
       "title": "Ask HN: What is the point of LICENCE in AI age?",
@@ -136,7 +174,7 @@
         "LLM",
         "open source"
       ],
-      "rank": 7
+      "rank": 9
     },
     {
       "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
@@ -155,7 +193,7 @@
         "Google",
         "Apple Neural Engine"
       ],
-      "rank": 8
+      "rank": 10
     },
     {
       "title": "Anna's Archive Torrent Swarm Triage",
@@ -174,7 +212,7 @@
         "torrent swarm",
         "digital preservation"
       ],
-      "rank": 9
+      "rank": 11
     },
     {
       "title": "Anthropic's Rattle Language",
@@ -193,7 +231,7 @@
         "Rust",
         "Ant"
       ],
-      "rank": 10
+      "rank": 12
     },
     {
       "title": "The Future of Libjpeg-Turbo",
@@ -212,7 +250,7 @@
         "open source",
         "LLMs"
       ],
-      "rank": 11
+      "rank": 13
     },
     {
       "title": "Lies, Damned Lies, and AI Benchmarks",
@@ -231,7 +269,7 @@
         "Artificial Analysis",
         "OpenAI"
       ],
-      "rank": 12
+      "rank": 14
     },
     {
       "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
@@ -250,7 +288,7 @@
         "DiverMakeup",
         "Go"
       ],
-      "rank": 13
+      "rank": 15
     },
     {
       "title": "Formally Verifying Signal's Security at the Machine-Code Level",
@@ -269,7 +307,7 @@
         "machine code",
         "assembly"
       ],
-      "rank": 14
+      "rank": 16
     }
   ]
 }
