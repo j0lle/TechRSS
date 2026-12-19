@@ -1,10 +1,86 @@
 {
   "date": "2026-12-19",
   "total_feeds": 95,
-  "success_feeds": 91,
-  "total_articles": 3616,
-  "filtered_articles": 29,
+  "success_feeds": 84,
+  "total_articles": 3477,
+  "filtered_articles": 32,
   "articles": [
+    {
+      "title": "Expanding our safeguards on AI research",
+      "title_display": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "pub_date": "2026-12-19T02:30:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 161,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Opus",
+        "LLM pretraining"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "title_display": "GTA VI Now Playable at 30 FPS on Linux",
+      "link": "https://portwatch-vi.xyz/",
+      "pub_date": "2026-12-18T22:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 305,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "GTA VI",
+        "Linux",
+        "Vulkan",
+        "Rockstar Games"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "New versions of CockroachDB are going to be closed source",
+      "title_display": "New versions of CockroachDB are going to be closed source",
+      "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "pub_date": "2026-12-18T21:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 277,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "CockroachDB",
+        "Cockroach Labs",
+        "open source",
+        "source code"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "title_display": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "pub_date": "2026-12-18T21:20:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 154,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Redis",
+        "GitHub",
+        "CI/CD",
+        "package signing"
+      ],
+      "rank": 4
+    },
     {
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
       "title_display": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
@@ -22,7 +98,45 @@
         "RTX 3090",
         "llama.cpp"
       ],
-      "rank": 1
+      "rank": 5
+    },
+    {
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "title_display": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "link": "https://github.com/emberian/swarmholler",
+      "pub_date": "2026-12-18T19:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 202,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "Swarmholler",
+        "Anna's Archive",
+        "GitHub",
+        "ISBN"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "Ask HN: What is the point of LICENCE in AI age?",
+      "title_display": "Ask HN: What is the point of LICENCE in AI age?",
+      "link": "https://news.ycombinator.com/item?id=50954030",
+      "pub_date": "2026-12-18T18:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 155,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "copyright",
+        "software licenses",
+        "LLM",
+        "open source"
+      ],
+      "rank": 7
     },
     {
       "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
@@ -41,7 +155,7 @@
         "Google",
         "Apple Neural Engine"
       ],
-      "rank": 2
+      "rank": 8
     },
     {
       "title": "Anna's Archive Torrent Swarm Triage",
@@ -51,7 +165,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 561,
+      "hn_points": 930,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -60,7 +174,7 @@
         "torrent swarm",
         "digital preservation"
       ],
-      "rank": 3
+      "rank": 9
     },
     {
       "title": "Anthropic's Rattle Language",
@@ -79,7 +193,7 @@
         "Rust",
         "Ant"
       ],
-      "rank": 4
+      "rank": 10
     },
     {
       "title": "The Future of Libjpeg-Turbo",
@@ -98,7 +212,7 @@
         "open source",
         "LLMs"
       ],
-      "rank": 5
+      "rank": 11
     },
     {
       "title": "Lies, Damned Lies, and AI Benchmarks",
@@ -117,7 +231,7 @@
         "Artificial Analysis",
         "OpenAI"
       ],
-      "rank": 6
+      "rank": 12
     },
     {
       "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
@@ -136,7 +250,7 @@
         "DiverMakeup",
         "Go"
       ],
-      "rank": 7
+      "rank": 13
     },
     {
       "title": "Formally Verifying Signal's Security at the Machine-Code Level",
@@ -155,7 +269,7 @@
         "machine code",
         "assembly"
       ],
-      "rank": 8
+      "rank": 14
     }
   ]
 }
