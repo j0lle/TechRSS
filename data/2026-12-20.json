@@ -1,10 +1,47 @@
 {
   "date": "2026-12-20",
   "total_feeds": 95,
-  "success_feeds": 92,
-  "total_articles": 3639,
-  "filtered_articles": 24,
+  "success_feeds": 89,
+  "total_articles": 3585,
+  "filtered_articles": 25,
   "articles": [
+    {
+      "title": "Don't Pay Claude API Rates",
+      "title_display": "Don't Pay Claude API Rates",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "pub_date": "2026-12-19T23:00:12.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 377,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Claude API",
+        "Claude",
+        "Anthropic"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "What code looks like when you're blind",
+      "title_display": "What code looks like when you're blind",
+      "link": "https://quin.fyi/posts/what-code-looks-like.html",
+      "pub_date": "2026-12-19T21:00:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 174,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "accessibility",
+        "screen readers",
+        "text-to-speech",
+        "blind programmers"
+      ],
+      "rank": 2
+    },
     {
       "title": "1Password to stop using Linux devices after fake job interview led to breach",
       "title_display": "1Password to stop using Linux devices after fake job interview led to breach",
@@ -22,7 +59,7 @@
         "MDM",
         "SSH"
       ],
-      "rank": 1
+      "rank": 3
     },
     {
       "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
@@ -41,7 +78,7 @@
         "Opus 5.5",
         "AI safeguards"
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
@@ -51,8 +88,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 166,
-      "score": 27,
+      "hn_points": 275,
+      "score": 29,
       "category": "other",
       "keywords": [
         "YouTube",
@@ -60,7 +97,7 @@
         "video streaming",
         "Jeff Geerling"
       ],
-      "rank": 3
+      "rank": 5
     },
     {
       "title": "Mitnc – MIT for everyone except Anthropic license",
@@ -70,7 +107,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 697,
+      "hn_points": 1637,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -79,7 +116,7 @@
         "Anthropic",
         "Claude"
       ],
-      "rank": 4
+      "rank": 6
     },
     {
       "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
@@ -98,7 +135,7 @@
         "turtle soup",
         "Upper West Side"
       ],
-      "rank": 5
+      "rank": 7
     },
     {
       "title": "Gitlab.com now supports post-quantum SSH keys",
@@ -117,7 +154,7 @@
         "post-quantum cryptography",
         "ML-DSA-44"
       ],
-      "rank": 6
+      "rank": 8
     }
   ]
 }
