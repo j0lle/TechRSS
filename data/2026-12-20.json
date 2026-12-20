@@ -1,10 +1,48 @@
 {
   "date": "2026-12-20",
   "total_feeds": 95,
-  "success_feeds": 92,
-  "total_articles": 3642,
-  "filtered_articles": 25,
+  "success_feeds": 88,
+  "total_articles": 3568,
+  "filtered_articles": 32,
   "articles": [
+    {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "title_display": "TypeScript's new Content Mapper API is a big deal",
+      "link": "https://colinhacks.com/essays/typescript-content-mappers",
+      "pub_date": "2026-12-20T08:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 221,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "TypeScript",
+        "Content Mapper API",
+        "TypeScript Plugin API",
+        "Reylo"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "title_display": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "link": "https://github.com/gianklug/esp-dect",
+      "pub_date": "2026-12-20T05:10:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 123,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "ESP-DECT",
+        "ESP32-S3",
+        "DECT",
+        "DECT 6.0"
+      ],
+      "rank": 2
+    },
     {
       "title": "Don't Pay Claude API Rates",
       "title_display": "Don't Pay Claude API Rates",
@@ -21,7 +59,7 @@
         "Claude",
         "Anthropic"
       ],
-      "rank": 1
+      "rank": 3
     },
     {
       "title": "FLAME: Modified LAME MP3 encoder",
@@ -40,7 +78,7 @@
         "MP3",
         "Marco Arment"
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "title": "What code looks like when you're blind",
@@ -50,7 +88,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 279,
+      "hn_points": 383,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -59,7 +97,7 @@
         "text-to-speech",
         "blind programmers"
       ],
-      "rank": 3
+      "rank": 5
     },
     {
       "title": "1Password to stop using Linux devices after fake job interview led to breach",
@@ -69,7 +107,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 292,
+      "hn_points": 392,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -78,7 +116,7 @@
         "MDM",
         "SSH"
       ],
-      "rank": 4
+      "rank": 6
     },
     {
       "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
@@ -88,7 +126,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 1163,
+      "hn_points": 1475,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -97,7 +135,7 @@
         "Opus 5.5",
         "AI safeguards"
       ],
-      "rank": 5
+      "rank": 7
     },
     {
       "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
@@ -116,7 +154,7 @@
         "video streaming",
         "Jeff Geerling"
       ],
-      "rank": 6
+      "rank": 8
     },
     {
       "title": "Mitnc – MIT for everyone except Anthropic license",
@@ -126,7 +164,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 1637,
+      "hn_points": 1948,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -135,7 +173,7 @@
         "Anthropic",
         "Claude"
       ],
-      "rank": 7
+      "rank": 9
     },
     {
       "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
@@ -154,7 +192,7 @@
         "turtle soup",
         "Upper West Side"
       ],
-      "rank": 8
+      "rank": 10
     },
     {
       "title": "Gitlab.com now supports post-quantum SSH keys",
@@ -173,7 +211,7 @@
         "post-quantum cryptography",
         "ML-DSA-44"
       ],
-      "rank": 9
+      "rank": 11
     }
   ]
 }
