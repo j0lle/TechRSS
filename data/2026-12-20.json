@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
   "total_feeds": 95,
-  "success_feeds": 89,
-  "total_articles": 3585,
+  "success_feeds": 92,
+  "total_articles": 3642,
   "filtered_articles": 25,
   "articles": [
     {
@@ -13,7 +13,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 377,
+      "hn_points": 692,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -24,6 +24,25 @@
       "rank": 1
     },
     {
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "title_display": "FLAME: Modified LAME MP3 encoder",
+      "link": "https://github.com/marcoarment/flame",
+      "pub_date": "2026-12-19T21:40:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 124,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "FLAME",
+        "LAME",
+        "MP3",
+        "Marco Arment"
+      ],
+      "rank": 2
+    },
+    {
       "title": "What code looks like when you're blind",
       "title_display": "What code looks like when you're blind",
       "link": "https://quin.fyi/posts/what-code-looks-like.html",
@@ -31,8 +50,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 174,
-      "score": 27,
+      "hn_points": 279,
+      "score": 30,
       "category": "other",
       "keywords": [
         "accessibility",
@@ -40,7 +59,7 @@
         "text-to-speech",
         "blind programmers"
       ],
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "1Password to stop using Linux devices after fake job interview led to breach",
@@ -50,8 +69,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 185,
-      "score": 27,
+      "hn_points": 292,
+      "score": 30,
       "category": "other",
       "keywords": [
         "1Password",
@@ -59,7 +78,7 @@
         "MDM",
         "SSH"
       ],
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
@@ -69,7 +88,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 553,
+      "hn_points": 1163,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -78,7 +97,7 @@
         "Opus 5.5",
         "AI safeguards"
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
@@ -97,7 +116,7 @@
         "video streaming",
         "Jeff Geerling"
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "Mitnc – MIT for everyone except Anthropic license",
@@ -116,7 +135,7 @@
         "Anthropic",
         "Claude"
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
@@ -135,7 +154,7 @@
         "turtle soup",
         "Upper West Side"
       ],
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Gitlab.com now supports post-quantum SSH keys",
@@ -154,7 +173,7 @@
         "post-quantum cryptography",
         "ML-DSA-44"
       ],
-      "rank": 8
+      "rank": 9
     }
   ]
 }
