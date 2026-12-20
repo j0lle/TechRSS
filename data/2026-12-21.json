@@ -3,8 +3,65 @@
   "total_feeds": 95,
   "success_feeds": 89,
   "total_articles": 3588,
-  "filtered_articles": 32,
+  "filtered_articles": 31,
   "articles": [
+    {
+      "title": "Ask HN: What are your predictions for 2027?",
+      "title_display": "Ask HN: What are your predictions for 2027?",
+      "link": "https://news.ycombinator.com/item?id=50977627",
+      "pub_date": "2026-12-20T18:40:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 175,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "AI",
+        "LLM",
+        "local LLM",
+        "cybersecurity"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "3FS: High Performance Distributed Filesystem",
+      "title_display": "3FS: High Performance Distributed Filesystem",
+      "link": "https://github.com/deepseek-ai/3fs",
+      "pub_date": "2026-12-20T18:40:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 190,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "3FS",
+        "DeepSeek",
+        "distributed filesystem",
+        "KVCache"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "It's (Already) Too Late",
+      "title_display": "It's (Already) Too Late",
+      "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "pub_date": "2026-12-20T17:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 552,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "George Hotz",
+        "LLMs",
+        "Anthropic",
+        "ChatGPT"
+      ],
+      "rank": 3
+    },
     {
       "title": "Block Anthropic traffic from your websites",
       "title_display": "Block Anthropic traffic from your websites",
@@ -13,7 +70,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 647,
+      "hn_points": 1286,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -22,7 +79,7 @@
         "AI crawlers",
         "OpenAI"
       ],
-      "rank": 1
+      "rank": 4
     },
     {
       "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
@@ -39,7 +96,7 @@
         "Supergif",
         "GIF"
       ],
-      "rank": 2
+      "rank": 5
     }
   ]
 }
