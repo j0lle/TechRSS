@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-22",
+  "total_feeds": 95,
+  "success_feeds": 89,
+  "total_articles": 3588,
+  "filtered_articles": 35,
+  "articles": [
+    {
+      "title": "It took me 13 years to build a successor to Excel VBA",
+      "title_display": "It took me 13 years to build a successor to Excel VBA",
+      "link": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+      "pub_date": "2026-12-21T06:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 141,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "xlwings",
+        "Excel",
+        "VBA",
+        "Python"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "title_display": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "link": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "pub_date": "2026-12-21T03:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 129,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Bangladesh",
+        "digital banking",
+        "cyberattack",
+        "LLM"
+      ],
+      "rank": 2
+    }
+  ]
+}
