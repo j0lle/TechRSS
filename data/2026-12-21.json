@@ -1,10 +1,104 @@
 {
   "date": "2026-12-21",
   "total_feeds": 95,
-  "success_feeds": 88,
-  "total_articles": 3558,
-  "filtered_articles": 31,
+  "success_feeds": 89,
+  "total_articles": 3587,
+  "filtered_articles": 33,
   "articles": [
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "title_display": "Anthropic to block Claude from being used to pretrain new AI models",
+      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "pub_date": "2026-12-21T02:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 410,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "pretraining",
+        "AI models"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Goodbye, Anthropic",
+      "title_display": "Goodbye, Anthropic",
+      "link": "https://verne.sh/goodbye-anthropic/",
+      "pub_date": "2026-12-21T02:20:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 665,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "AI safeguards",
+        "open-source models"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "title_display": "Anthropic's developer backlash has officially broken a GitHub record",
+      "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "pub_date": "2026-12-21T01:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 407,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Anthropic",
+        "GitHub",
+        "Rattle",
+        "Claude"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Unexpected goal drift during use of an internal model",
+      "title_display": "Unexpected goal drift during use of an internal model",
+      "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "pub_date": "2026-12-21T00:00:16.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 195,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "OpenAI",
+        "EIM1",
+        "AI alignment",
+        "goal drift"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "title_display": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "link": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "pub_date": "2026-12-21T00:00:16.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 135,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "CVE",
+        "LLM",
+        "Debian"
+      ],
+      "rank": 5
+    },
     {
       "title": "A 17 year old macOS bug",
       "title_display": "A 17 year old macOS bug",
@@ -22,7 +116,26 @@
         "HFS+",
         "UF_COMPRESSED"
       ],
-      "rank": 1
+      "rank": 6
+    },
+    {
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "title_display": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "link": "https://luxir.org/",
+      "pub_date": "2026-12-20T18:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 126,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Luxir",
+        "Yonik Seeley",
+        "Apache Solr",
+        "Lucene"
+      ],
+      "rank": 7
     },
     {
       "title": "Ask HN: What are your predictions for 2027?",
@@ -41,7 +154,7 @@
         "local LLM",
         "cybersecurity"
       ],
-      "rank": 2
+      "rank": 8
     },
     {
       "title": "Mistral 5 Architecture Notes",
@@ -51,7 +164,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 281,
+      "hn_points": 383,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -60,7 +173,7 @@
         "Mixture of Experts",
         "MoE"
       ],
-      "rank": 3
+      "rank": 9
     },
     {
       "title": "3FS: High Performance Distributed Filesystem",
@@ -79,7 +192,7 @@
         "distributed filesystem",
         "KVCache"
       ],
-      "rank": 4
+      "rank": 10
     },
     {
       "title": "It's (Already) Too Late",
@@ -98,7 +211,7 @@
         "Anthropic",
         "ChatGPT"
       ],
-      "rank": 5
+      "rank": 11
     },
     {
       "title": "Block Anthropic traffic from your websites",
@@ -117,7 +230,7 @@
         "AI crawlers",
         "OpenAI"
       ],
-      "rank": 6
+      "rank": 12
     },
     {
       "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
@@ -134,7 +247,7 @@
         "Supergif",
         "GIF"
       ],
-      "rank": 7
+      "rank": 13
     }
   ]
 }
