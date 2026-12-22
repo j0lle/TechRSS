@@ -1,10 +1,86 @@
 {
   "date": "2026-12-22",
   "total_feeds": 95,
-  "success_feeds": 88,
-  "total_articles": 3558,
-  "filtered_articles": 37,
+  "success_feeds": 89,
+  "total_articles": 3589,
+  "filtered_articles": 35,
   "articles": [
+    {
+      "title": "Sitting Congress members have ties to Anthropic",
+      "title_display": "Sitting Congress members have ties to Anthropic",
+      "link": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "pub_date": "2026-12-22T04:10:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 232,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "Anthropic",
+        "US Congress",
+        "OpenAI",
+        "Chuck Schumer"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Kimi K3.2 Flash",
+      "title_display": "Kimi K3.2 Flash",
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "pub_date": "2026-12-22T02:20:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 314,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Kimi K3.2 Flash",
+        "Kimi",
+        "Kimi.ai",
+        "Kagi"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Apple Container",
+      "title_display": "Apple Container",
+      "link": "https://github.com/apple/container",
+      "pub_date": "2026-12-22T00:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 137,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Apple Container",
+        "Apple",
+        "containers",
+        "Colima"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Vending-Bench 3",
+      "title_display": "Vending-Bench 3",
+      "link": "https://andonlabs.com/evals/vending-bench-3",
+      "pub_date": "2026-12-21T20:50:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 130,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Vending-Bench 3",
+        "Andon Labs",
+        "LLM",
+        "benchmark"
+      ],
+      "rank": 4
+    },
     {
       "title": "Opus 5.6 and Sonnet 5.6",
       "title_display": "Opus 5.6 and Sonnet 5.6",
@@ -22,7 +98,7 @@
         "Claude Opus 5.6",
         "Claude Sonnet 5.6"
       ],
-      "rank": 1
+      "rank": 5
     },
     {
       "title": "Ask HN: So, where is all the improvement?",
@@ -41,7 +117,7 @@
         "Claude",
         "vibe coding"
       ],
-      "rank": 2
+      "rank": 6
     },
     {
       "title": "Pi Roam",
@@ -51,7 +127,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 428,
+      "hn_points": 733,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -60,7 +136,7 @@
         "coding agents",
         "Claude Code"
       ],
-      "rank": 3
+      "rank": 7
     },
     {
       "title": "It took me 13 years to build a successor to Excel VBA",
@@ -79,7 +155,7 @@
         "VBA",
         "Python"
       ],
-      "rank": 4
+      "rank": 8
     },
     {
       "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
@@ -98,7 +174,7 @@
         "cyberattack",
         "LLM"
       ],
-      "rank": 5
+      "rank": 9
     }
   ]
 }
