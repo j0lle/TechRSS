@@ -3,8 +3,27 @@
   "total_feeds": 95,
   "success_feeds": 89,
   "total_articles": 3589,
-  "filtered_articles": 35,
+  "filtered_articles": 40,
   "articles": [
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "title_display": "Ask HN: Where did you move to from Claude Code",
+      "link": "https://news.ycombinator.com/item?id=51002896",
+      "pub_date": "2026-12-22T07:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 364,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Claude Code",
+        "OpenCode",
+        "Codex",
+        "DeepSeek"
+      ],
+      "rank": 1
+    },
     {
       "title": "Sitting Congress members have ties to Anthropic",
       "title_display": "Sitting Congress members have ties to Anthropic",
@@ -22,7 +41,44 @@
         "OpenAI",
         "Chuck Schumer"
       ],
-      "rank": 1
+      "rank": 2
+    },
+    {
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "title_display": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "link": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "pub_date": "2026-12-22T04:00:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 235,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "MiFID II",
+        "Sparcero",
+        "EU stock prices API"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "title_display": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "link": "https://mesmer.tools/free-tools/tts-generator",
+      "pub_date": "2026-12-22T03:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 153,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "KokoroTTS",
+        "text-to-speech",
+        "model distillation",
+        "WebAssembly"
+      ],
+      "rank": 4
     },
     {
       "title": "Kimi K3.2 Flash",
@@ -32,7 +88,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 314,
+      "hn_points": 644,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -41,7 +97,7 @@
         "Kimi.ai",
         "Kagi"
       ],
-      "rank": 2
+      "rank": 5
     },
     {
       "title": "Apple Container",
@@ -51,8 +107,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 137,
-      "score": 26,
+      "hn_points": 239,
+      "score": 29,
       "category": "other",
       "keywords": [
         "Apple Container",
@@ -60,7 +116,7 @@
         "containers",
         "Colima"
       ],
-      "rank": 3
+      "rank": 6
     },
     {
       "title": "Vending-Bench 3",
@@ -79,7 +135,7 @@
         "LLM",
         "benchmark"
       ],
-      "rank": 4
+      "rank": 7
     },
     {
       "title": "Opus 5.6 and Sonnet 5.6",
@@ -98,7 +154,7 @@
         "Claude Opus 5.6",
         "Claude Sonnet 5.6"
       ],
-      "rank": 5
+      "rank": 8
     },
     {
       "title": "Ask HN: So, where is all the improvement?",
@@ -117,7 +173,7 @@
         "Claude",
         "vibe coding"
       ],
-      "rank": 6
+      "rank": 9
     },
     {
       "title": "Pi Roam",
@@ -136,7 +192,7 @@
         "coding agents",
         "Claude Code"
       ],
-      "rank": 7
+      "rank": 10
     },
     {
       "title": "It took me 13 years to build a successor to Excel VBA",
@@ -155,7 +211,7 @@
         "VBA",
         "Python"
       ],
-      "rank": 8
+      "rank": 11
     },
     {
       "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
@@ -174,7 +230,7 @@
         "cyberattack",
         "LLM"
       ],
-      "rank": 9
+      "rank": 12
     }
   ]
 }
