@@ -1,10 +1,67 @@
 {
   "date": "2026-12-22",
   "total_feeds": 95,
-  "success_feeds": 89,
-  "total_articles": 3588,
-  "filtered_articles": 35,
+  "success_feeds": 88,
+  "total_articles": 3558,
+  "filtered_articles": 37,
   "articles": [
+    {
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "title_display": "Opus 5.6 and Sonnet 5.6",
+      "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "pub_date": "2026-12-21T19:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 638,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Claude Opus 5.6",
+        "Claude Sonnet 5.6"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Ask HN: So, where is all the improvement?",
+      "title_display": "Ask HN: So, where is all the improvement?",
+      "link": "https://news.ycombinator.com/item?id=50993690",
+      "pub_date": "2026-12-21T18:50:16.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 262,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "AI",
+        "LLMs",
+        "Claude",
+        "vibe coding"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Pi Roam",
+      "title_display": "Pi Roam",
+      "link": "https://pi.dev/roam",
+      "pub_date": "2026-12-21T17:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 428,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Pi Roam",
+        "Pi",
+        "coding agents",
+        "Claude Code"
+      ],
+      "rank": 3
+    },
     {
       "title": "It took me 13 years to build a successor to Excel VBA",
       "title_display": "It took me 13 years to build a successor to Excel VBA",
@@ -22,7 +79,7 @@
         "VBA",
         "Python"
       ],
-      "rank": 1
+      "rank": 4
     },
     {
       "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
@@ -41,7 +98,7 @@
         "cyberattack",
         "LLM"
       ],
-      "rank": 2
+      "rank": 5
     }
   ]
 }
