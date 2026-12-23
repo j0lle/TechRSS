@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-24",
+  "total_feeds": 95,
+  "success_feeds": 91,
+  "total_articles": 3632,
+  "filtered_articles": 41,
+  "articles": [
+    {
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "title_display": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "pub_date": "2026-12-23T15:00:16.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 107,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "Anthropic",
+        "Claude 5.6",
+        "JSON",
+        "structured outputs"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "title_display": "Tell HN: Claude Is Stopping My Everything",
+      "link": "https://news.ycombinator.com/item?id=51019938",
+      "pub_date": "2026-12-23T09:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 548,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "Claude Code",
+        "OpenAI"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Using GitHub from IPv6-only hosts",
+      "title_display": "Using GitHub from IPv6-only hosts",
+      "link": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "pub_date": "2026-12-23T08:50:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 131,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "GitHub",
+        "IPv6",
+        "NAT64",
+        "DNS64"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+      "title_display": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+      "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "pub_date": "2026-12-23T07:00:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 149,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "METR",
+        "Anthropic",
+        "AI agents",
+        "agent control"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "title_display": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "pub_date": "2026-12-23T05:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 217,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "UTM",
+        "Apple Virtualization",
+        "macOS",
+        "virtual machines"
+      ],
+      "rank": 5
+    }
+  ]
+}
