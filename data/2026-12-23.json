@@ -2,9 +2,28 @@
   "date": "2026-12-23",
   "total_feeds": 95,
   "success_feeds": 89,
-  "total_articles": 3592,
-  "filtered_articles": 43,
+  "total_articles": 3598,
+  "filtered_articles": 40,
   "articles": [
+    {
+      "title": "Clint Eastwood Dead at 96",
+      "title_display": "Clint Eastwood Dead at 96",
+      "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "pub_date": "2026-12-23T02:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 361,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Clint Eastwood",
+        "The New York Times",
+        "Unforgiven",
+        "Gran Torino"
+      ],
+      "rank": 1
+    },
     {
       "title": "Google got Gemini back to the frontier",
       "title_display": "Google got Gemini back to the frontier",
@@ -13,8 +32,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 179,
-      "score": 27,
+      "hn_points": 386,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Gemini",
@@ -22,7 +41,7 @@
         "Google DeepMind",
         "post-training"
       ],
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "Blood – Programming Language",
@@ -32,8 +51,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 245,
-      "score": 29,
+      "hn_points": 356,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Blood",
@@ -41,7 +60,7 @@
         "Rust",
         "CSP"
       ],
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "Anthropic's Crypto-Notes",
@@ -59,7 +78,7 @@
         "Cryptography",
         "Claude"
       ],
-      "rank": 3
+      "rank": 4
     },
     {
       "title": "You probably want to train your own decision model",
@@ -78,7 +97,7 @@
         "Jev",
         "LLM"
       ],
-      "rank": 4
+      "rank": 5
     },
     {
       "title": "I Audited Rattle, Anthropic's New Language: 70% Open Source, 6% New Code",
@@ -97,7 +116,7 @@
         "open source",
         "software licensing"
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "title": "Claude Opus 5.6 requires data retention by default",
@@ -116,7 +135,7 @@
         "Anthropic",
         "data retention"
       ],
-      "rank": 6
+      "rank": 7
     },
     {
       "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
@@ -133,7 +152,7 @@
         "Ruby",
         "Ruby 4.1"
       ],
-      "rank": 7
+      "rank": 8
     },
     {
       "title": "Linux on Apple Silicon M1-M6",
@@ -152,7 +171,7 @@
         "Apple Silicon",
         "Asahi Linux"
       ],
-      "rank": 8
+      "rank": 9
     },
     {
       "title": "Bosch launches official heat pump APIs for local and remote access",
@@ -171,7 +190,7 @@
         "API",
         "Home Comfort"
       ],
-      "rank": 9
+      "rank": 10
     }
   ]
 }
