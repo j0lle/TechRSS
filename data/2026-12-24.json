@@ -1,10 +1,29 @@
 {
   "date": "2026-12-24",
   "total_feeds": 95,
-  "success_feeds": 91,
-  "total_articles": 3632,
-  "filtered_articles": 41,
+  "success_feeds": 89,
+  "total_articles": 3599,
+  "filtered_articles": 39,
   "articles": [
+    {
+      "title": "GLM-5.4 Weights Released",
+      "title_display": "GLM-5.4 Weights Released",
+      "link": "https://huggingface.co/zai-org/GLM-5.4",
+      "pub_date": "2026-12-23T15:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 253,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "GLM-5.4",
+        "Z.ai",
+        "Hugging Face",
+        "vLLM"
+      ],
+      "rank": 1
+    },
     {
       "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
       "title_display": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
@@ -13,8 +32,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 107,
-      "score": 25,
+      "hn_points": 315,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Anthropic",
@@ -22,7 +41,62 @@
         "JSON",
         "structured outputs"
       ],
-      "rank": 1
+      "rank": 2
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "title_display": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "link": "https://github.com/erfanzar/inferrex",
+      "pub_date": "2026-12-23T14:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 192,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "Inferrax",
+        "Apple Silicon",
+        "Metal 4.1",
+        "Rust"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Undocumented Hacker News Features",
+      "title_display": "Undocumented Hacker News Features",
+      "link": "https://github.com/minimaxir/hacker-news-undocumented",
+      "pub_date": "2026-12-23T13:40:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 338,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Hacker News",
+        "GitHub"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "title_display": "Ask HN: What is your experience with DeepSeek harness?",
+      "link": "https://news.ycombinator.com/item?id=51021542",
+      "pub_date": "2026-12-23T12:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 139,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "DeepSeek",
+        "DSH",
+        "AI coding agents",
+        "LLM harnesses"
+      ],
+      "rank": 5
     },
     {
       "title": "Tell HN: Claude Is Stopping My Everything",
@@ -32,7 +106,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 548,
+      "hn_points": 1481,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -41,7 +115,7 @@
         "Claude Code",
         "OpenAI"
       ],
-      "rank": 2
+      "rank": 6
     },
     {
       "title": "Using GitHub from IPv6-only hosts",
@@ -60,7 +134,7 @@
         "NAT64",
         "DNS64"
       ],
-      "rank": 3
+      "rank": 7
     },
     {
       "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
@@ -79,7 +153,7 @@
         "AI agents",
         "agent control"
       ],
-      "rank": 4
+      "rank": 8
     },
     {
       "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
@@ -89,8 +163,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 217,
-      "score": 28,
+      "hn_points": 317,
+      "score": 30,
       "category": "other",
       "keywords": [
         "UTM",
@@ -98,7 +172,7 @@
         "macOS",
         "virtual machines"
       ],
-      "rank": 5
+      "rank": 9
     }
   ]
 }
