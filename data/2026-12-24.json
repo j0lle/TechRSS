@@ -1,10 +1,86 @@
 {
   "date": "2026-12-24",
   "total_feeds": 95,
-  "success_feeds": 87,
-  "total_articles": 3550,
-  "filtered_articles": 32,
+  "success_feeds": 89,
+  "total_articles": 3601,
+  "filtered_articles": 19,
   "articles": [
+    {
+      "title": "Meta Glasses Banned in the Netherlands",
+      "title_display": "Meta Glasses Banned in the Netherlands",
+      "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+      "pub_date": "2026-12-24T12:10:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 419,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Meta",
+        "Meta Glasses",
+        "GDPR",
+        "Netherlands"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "title_display": "Samsung moves SmartThings API access behind paywall",
+      "link": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "pub_date": "2026-12-24T10:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 126,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Samsung",
+        "SmartThings",
+        "Home Assistant",
+        "SmartThings API"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "OpenAI just banned Codex from composing music through code",
+      "title_display": "OpenAI just banned Codex from composing music through code",
+      "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "pub_date": "2026-12-24T06:20:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 141,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "OpenAI",
+        "Codex",
+        "Sound Generator",
+        "GPT"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "title_display": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "link": "https://news.ycombinator.com/item?id=51031812",
+      "pub_date": "2026-12-24T03:50:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 156,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Vultr",
+        "Kubernetes",
+        "Calico",
+        "SSH"
+      ],
+      "rank": 4
+    },
     {
       "title": "The PalmPilot was a software wonderland–no app store required",
       "title_display": "The PalmPilot was a software wonderland–no app store required",
@@ -13,14 +89,14 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 123,
-      "score": 25,
+      "hn_points": 228,
+      "score": 29,
       "category": "other",
       "keywords": [
         "PalmPilot",
         "app store"
       ],
-      "rank": 1
+      "rank": 5
     },
     {
       "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
@@ -30,8 +106,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 245,
-      "score": 29,
+      "hn_points": 348,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Neon",
@@ -39,7 +115,7 @@
         "Devin",
         "benchmarks"
       ],
-      "rank": 2
+      "rank": 6
     },
     {
       "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
@@ -49,8 +125,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 141,
-      "score": 26,
+      "hn_points": 241,
+      "score": 29,
       "category": "other",
       "keywords": [
         "DEA",
@@ -58,7 +134,26 @@
         "controlled substances",
         "ADHD"
       ],
-      "rank": 3
+      "rank": 7
+    },
+    {
+      "title": "Exercise does not cause Atrial Fibrillation in men",
+      "title_display": "Exercise does not cause Atrial Fibrillation in men",
+      "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+      "pub_date": "2026-12-23T21:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 123,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "Atrial Fibrillation",
+        "exercise",
+        "endurance athletes",
+        "cardiac monitoring"
+      ],
+      "rank": 8
     },
     {
       "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
@@ -77,7 +172,7 @@
         "Codex",
         "GPT"
       ],
-      "rank": 4
+      "rank": 9
     },
     {
       "title": "GLM-5.4 Weights Released",
@@ -96,7 +191,7 @@
         "Hugging Face",
         "vLLM"
       ],
-      "rank": 5
+      "rank": 10
     },
     {
       "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
@@ -115,7 +210,7 @@
         "JSON",
         "structured outputs"
       ],
-      "rank": 6
+      "rank": 11
     },
     {
       "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
@@ -134,7 +229,7 @@
         "Metal 4.1",
         "Rust"
       ],
-      "rank": 7
+      "rank": 12
     },
     {
       "title": "Undocumented Hacker News Features",
@@ -151,7 +246,7 @@
         "Hacker News",
         "GitHub"
       ],
-      "rank": 8
+      "rank": 13
     },
     {
       "title": "The UK Web Archive: continuing our work behind the scenes",
@@ -170,7 +265,7 @@
         "cyberattack",
         "electronic legal deposit"
       ],
-      "rank": 9
+      "rank": 14
     },
     {
       "title": "Ask HN: What is your experience with DeepSeek harness?",
@@ -189,7 +284,7 @@
         "AI coding agents",
         "LLM harnesses"
       ],
-      "rank": 10
+      "rank": 15
     },
     {
       "title": "Tell HN: Claude Is Stopping My Everything",
@@ -208,7 +303,7 @@
         "Claude Code",
         "OpenAI"
       ],
-      "rank": 11
+      "rank": 16
     },
     {
       "title": "Using GitHub from IPv6-only hosts",
@@ -227,7 +322,7 @@
         "NAT64",
         "DNS64"
       ],
-      "rank": 12
+      "rank": 17
     },
     {
       "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
@@ -246,7 +341,7 @@
         "AI agents",
         "agent control"
       ],
-      "rank": 13
+      "rank": 18
     },
     {
       "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
@@ -265,7 +360,7 @@
         "macOS",
         "virtual machines"
       ],
-      "rank": 14
+      "rank": 19
     }
   ]
 }
