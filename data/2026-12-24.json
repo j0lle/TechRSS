@@ -1,10 +1,65 @@
 {
   "date": "2026-12-24",
   "total_feeds": 95,
-  "success_feeds": 89,
-  "total_articles": 3600,
+  "success_feeds": 87,
+  "total_articles": 3550,
   "filtered_articles": 32,
   "articles": [
+    {
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "title_display": "The PalmPilot was a software wonderland–no app store required",
+      "link": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "pub_date": "2026-12-24T03:20:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 123,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "PalmPilot",
+        "app store"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "title_display": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "link": "https://devin.ai/blog/neon-vs-opus",
+      "pub_date": "2026-12-24T00:30:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 245,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "Neon",
+        "Opus",
+        "Devin",
+        "benchmarks"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "title_display": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "pub_date": "2026-12-23T23:30:16.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 141,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "DEA",
+        "telehealth",
+        "controlled substances",
+        "ADHD"
+      ],
+      "rank": 3
+    },
     {
       "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
       "title_display": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
@@ -22,7 +77,7 @@
         "Codex",
         "GPT"
       ],
-      "rank": 1
+      "rank": 4
     },
     {
       "title": "GLM-5.4 Weights Released",
@@ -41,7 +96,7 @@
         "Hugging Face",
         "vLLM"
       ],
-      "rank": 2
+      "rank": 5
     },
     {
       "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
@@ -60,7 +115,7 @@
         "JSON",
         "structured outputs"
       ],
-      "rank": 3
+      "rank": 6
     },
     {
       "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
@@ -79,7 +134,7 @@
         "Metal 4.1",
         "Rust"
       ],
-      "rank": 4
+      "rank": 7
     },
     {
       "title": "Undocumented Hacker News Features",
@@ -96,7 +151,26 @@
         "Hacker News",
         "GitHub"
       ],
-      "rank": 5
+      "rank": 8
+    },
+    {
+      "title": "The UK Web Archive: continuing our work behind the scenes",
+      "title_display": "The UK Web Archive: continuing our work behind the scenes",
+      "link": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "pub_date": "2026-12-23T13:10:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 127,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "UK Web Archive",
+        "British Library",
+        "cyberattack",
+        "electronic legal deposit"
+      ],
+      "rank": 9
     },
     {
       "title": "Ask HN: What is your experience with DeepSeek harness?",
@@ -115,7 +189,7 @@
         "AI coding agents",
         "LLM harnesses"
       ],
-      "rank": 6
+      "rank": 10
     },
     {
       "title": "Tell HN: Claude Is Stopping My Everything",
@@ -134,7 +208,7 @@
         "Claude Code",
         "OpenAI"
       ],
-      "rank": 7
+      "rank": 11
     },
     {
       "title": "Using GitHub from IPv6-only hosts",
@@ -153,7 +227,7 @@
         "NAT64",
         "DNS64"
       ],
-      "rank": 8
+      "rank": 12
     },
     {
       "title": "METR Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
@@ -172,7 +246,7 @@
         "AI agents",
         "agent control"
       ],
-      "rank": 9
+      "rank": 13
     },
     {
       "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
@@ -191,7 +265,7 @@
         "macOS",
         "virtual machines"
       ],
-      "rank": 10
+      "rank": 14
     }
   ]
 }
