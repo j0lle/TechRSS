@@ -2,7 +2,122 @@
   "date": "2026-12-25",
   "total_feeds": 95,
   "success_feeds": 89,
-  "total_articles": 3601,
-  "filtered_articles": 17,
-  "articles": []
+  "total_articles": 3602,
+  "filtered_articles": 20,
+  "articles": [
+    {
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "title_display": "Backdoor in upstream anacron since Dec 2025",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "pub_date": "2026-12-24T22:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 284,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "anacron",
+        "Debian",
+        "Ubuntu",
+        "Kali Linux"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "title_display": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "link": "https://github.com/openai/codex/issues/70477",
+      "pub_date": "2026-12-24T20:20:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 407,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "OpenAI",
+        "Codex",
+        "MIDI",
+        "music generation"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "title_display": "The hard problem of consciousness doesn't correlate with anything",
+      "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "pub_date": "2026-12-24T19:10:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 129,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "consciousness",
+        "hard problem of consciousness",
+        "David Chalmers",
+        "illusionism"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Getting Started with Open Models",
+      "title_display": "Getting Started with Open Models",
+      "link": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "pub_date": "2026-12-24T18:30:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 428,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Open Models",
+        "llama.cpp",
+        "DeepSeek",
+        "GLM"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "title_display": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "pub_date": "2026-12-24T18:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 139,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "CIA",
+        "JFK assassination",
+        "Mexico",
+        "National Security Archive"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "Ugly (But Fast) Dot Product",
+      "title_display": "Ugly (But Fast) Dot Product",
+      "link": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+      "pub_date": "2026-12-24T08:30:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 120,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "dot product",
+        "LLVM",
+        "FMA",
+        "matrix multiplication"
+      ],
+      "rank": 6
+    }
+  ]
 }
