@@ -3,8 +3,27 @@
   "total_feeds": 95,
   "success_feeds": 89,
   "total_articles": 3602,
-  "filtered_articles": 20,
+  "filtered_articles": 21,
   "articles": [
+    {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "title_display": "A full 0-click AirDrop chain from a TLS bug",
+      "link": "https://calif.io/research/airdrop",
+      "pub_date": "2026-12-24T23:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 265,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "Apple",
+        "AirDrop",
+        "iOS",
+        "TLS"
+      ],
+      "rank": 1
+    },
     {
       "title": "Backdoor in upstream anacron since Dec 2025",
       "title_display": "Backdoor in upstream anacron since Dec 2025",
@@ -13,7 +32,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 284,
+      "hn_points": 395,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -22,7 +41,7 @@
         "Ubuntu",
         "Kali Linux"
       ],
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
@@ -41,7 +60,7 @@
         "MIDI",
         "music generation"
       ],
-      "rank": 2
+      "rank": 3
     },
     {
       "title": "The hard problem of consciousness doesn't correlate with anything",
@@ -51,8 +70,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 129,
-      "score": 26,
+      "hn_points": 234,
+      "score": 29,
       "category": "other",
       "keywords": [
         "consciousness",
@@ -60,7 +79,45 @@
         "David Chalmers",
         "illusionism"
       ],
-      "rank": 3
+      "rank": 4
+    },
+    {
+      "title": "The App Store and the end of software scarcity",
+      "title_display": "The App Store and the end of software scarcity",
+      "link": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+      "pub_date": "2026-12-24T18:50:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 127,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Apple",
+        "App Store",
+        "iOS",
+        "AI"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "title_display": "The IBM mainframe: How it runs and why it survives (2023)",
+      "link": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "pub_date": "2026-12-24T18:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 128,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "IBM",
+        "IBM mainframe",
+        "Linux",
+        "AIX"
+      ],
+      "rank": 6
     },
     {
       "title": "Getting Started with Open Models",
@@ -70,7 +127,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 428,
+      "hn_points": 840,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -79,7 +136,7 @@
         "DeepSeek",
         "GLM"
       ],
-      "rank": 4
+      "rank": 7
     },
     {
       "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
@@ -89,8 +146,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 139,
-      "score": 26,
+      "hn_points": 241,
+      "score": 29,
       "category": "other",
       "keywords": [
         "CIA",
@@ -98,7 +155,7 @@
         "Mexico",
         "National Security Archive"
       ],
-      "rank": 5
+      "rank": 8
     },
     {
       "title": "Ugly (But Fast) Dot Product",
@@ -117,7 +174,7 @@
         "FMA",
         "matrix multiplication"
       ],
-      "rank": 6
+      "rank": 9
     }
   ]
 }
