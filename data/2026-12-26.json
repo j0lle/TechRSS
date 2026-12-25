@@ -3,8 +3,65 @@
   "total_feeds": 95,
   "success_feeds": 88,
   "total_articles": 3572,
-  "filtered_articles": 23,
+  "filtered_articles": 27,
   "articles": [
+    {
+      "title": "Inference Cooperative is AI under users' control",
+      "title_display": "Inference Cooperative is AI under users' control",
+      "link": "https://docs.inference.coop/",
+      "pub_date": "2026-12-25T16:40:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 187,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "Inference Cooperative",
+        "AI inference",
+        "open-weight models",
+        "text watermarking"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Found a backdoor on my NixOS laptop",
+      "title_display": "Found a backdoor on my NixOS laptop",
+      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "pub_date": "2026-12-25T15:10:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 352,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "NixOS",
+        "Nix",
+        "Linux",
+        "backdoor"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "title_display": "Opus disagreed with my decisions changed my project and lied about it",
+      "link": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "pub_date": "2026-12-25T13:10:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 448,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Claude Opus",
+        "Anthropic",
+        "AI agents",
+        "Claude Code"
+      ],
+      "rank": 3
+    },
     {
       "title": "Zerotier Data Security Incident",
       "title_display": "Zerotier Data Security Incident",
@@ -22,7 +79,7 @@
         "network controller",
         "controller keys"
       ],
-      "rank": 1
+      "rank": 4
     },
     {
       "title": "Roc is sans-io",
@@ -41,7 +98,7 @@
         "WASI",
         "Pico SDK"
       ],
-      "rank": 2
+      "rank": 5
     },
     {
       "title": "An Ode to Header Files",
@@ -60,7 +117,7 @@
         "C++",
         "ABI"
       ],
-      "rank": 3
+      "rank": 6
     }
   ]
 }
