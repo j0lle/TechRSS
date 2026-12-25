@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-26",
+  "total_feeds": 95,
+  "success_feeds": 88,
+  "total_articles": 3572,
+  "filtered_articles": 23,
+  "articles": [
+    {
+      "title": "Zerotier Data Security Incident",
+      "title_display": "Zerotier Data Security Incident",
+      "link": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "pub_date": "2026-12-25T03:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 129,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "ZeroTier",
+        "VPN",
+        "network controller",
+        "controller keys"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Roc is sans-io",
+      "title_display": "Roc is sans-io",
+      "link": "https://arjunbajaj.com/roc-is-sans-io/",
+      "pub_date": "2026-12-24T21:10:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 136,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Roc",
+        "WebAssembly",
+        "WASI",
+        "Pico SDK"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "An Ode to Header Files",
+      "title_display": "An Ode to Header Files",
+      "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "pub_date": "2026-12-24T19:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 139,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Header files",
+        "C",
+        "C++",
+        "ABI"
+      ],
+      "rank": 3
+    }
+  ]
+}
