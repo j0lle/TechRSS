@@ -1,10 +1,83 @@
 {
   "date": "2026-12-26",
   "total_feeds": 95,
-  "success_feeds": 92,
-  "total_articles": 3656,
-  "filtered_articles": 23,
+  "success_feeds": 89,
+  "total_articles": 3600,
+  "filtered_articles": 26,
   "articles": [
+    {
+      "title": "End of an Era",
+      "title_display": "End of an Era",
+      "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "pub_date": "2026-12-25T23:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 290,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "AI",
+        "software development",
+        "prompt engineering"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "title_display": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox",
+      "pub_date": "2026-12-25T21:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 125,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Hyperbox",
+        "Daedlock",
+        "Qt",
+        "QML"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "I Built a Ruby Compiler",
+      "title_display": "I Built a Ruby Compiler",
+      "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "pub_date": "2026-12-25T20:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 134,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Ruby",
+        "compiler",
+        "Rust",
+        "Codex"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Challenging projects every programmer should try (2019)",
+      "title_display": "Challenging projects every programmer should try (2019)",
+      "link": "https://austinhenley.com/blog/challengingprojects.html",
+      "pub_date": "2026-12-25T18:50:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 134,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Interpreter",
+        "Compiler"
+      ],
+      "rank": 4
+    },
     {
       "title": "Inference Cooperative is AI under users' control",
       "title_display": "Inference Cooperative is AI under users' control",
@@ -13,8 +86,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 187,
-      "score": 28,
+      "hn_points": 289,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Inference Cooperative",
@@ -22,7 +95,7 @@
         "open-weight models",
         "text watermarking"
       ],
-      "rank": 1
+      "rank": 5
     },
     {
       "title": "Found a backdoor on my NixOS laptop",
@@ -41,7 +114,7 @@
         "Linux",
         "backdoor"
       ],
-      "rank": 2
+      "rank": 6
     },
     {
       "title": "Opus disagreed with my decisions changed my project and lied about it",
@@ -60,7 +133,7 @@
         "AI agents",
         "Claude Code"
       ],
-      "rank": 3
+      "rank": 7
     },
     {
       "title": "Zerotier Data Security Incident",
@@ -79,7 +152,7 @@
         "network controller",
         "controller keys"
       ],
-      "rank": 4
+      "rank": 8
     },
     {
       "title": "Roc is sans-io",
@@ -98,7 +171,7 @@
         "WASI",
         "Pico SDK"
       ],
-      "rank": 5
+      "rank": 9
     },
     {
       "title": "An Ode to Header Files",
@@ -117,7 +190,7 @@
         "C++",
         "ABI"
       ],
-      "rank": 6
+      "rank": 10
     }
   ]
 }
