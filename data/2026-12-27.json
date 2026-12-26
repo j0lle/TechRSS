@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-27",
+  "total_feeds": 95,
+  "success_feeds": 89,
+  "total_articles": 3598,
+  "filtered_articles": 20,
+  "articles": [
+    {
+      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+      "title_display": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+      "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "pub_date": "2026-12-26T16:00:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 333,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Claude Opus 5.6",
+        "Anthropic",
+        "Claude Code",
+        "AI alignment"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Everyone is building something and no one is using anything",
+      "title_display": "Everyone is building something and no one is using anything",
+      "link": "https://news.ycombinator.com/item?id=51061881",
+      "pub_date": "2026-12-26T16:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 478,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "AI",
+        "Claude",
+        "The Lean Startup",
+        "Rust"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "title_display": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "link": "https://github.com/CyberTofue/Superintelligence-1",
+      "pub_date": "2026-12-26T15:40:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 163,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Superintelligence-1",
+        "GitHub",
+        "language model",
+        "reasoning model"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "title_display": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "pub_date": "2026-12-26T11:10:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 155,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Home Assistant",
+        "ESPHome",
+        "LVGL",
+        "ESP32"
+      ],
+      "rank": 4
+    }
+  ]
+}
