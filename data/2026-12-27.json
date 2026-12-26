@@ -1,10 +1,47 @@
 {
   "date": "2026-12-27",
   "total_feeds": 95,
-  "success_feeds": 89,
-  "total_articles": 3598,
-  "filtered_articles": 20,
+  "success_feeds": 91,
+  "total_articles": 3632,
+  "filtered_articles": 21,
   "articles": [
+    {
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "title_display": "Roughly Here: Finds where you are from network delay alone",
+      "link": "https://roughlyhere.com/",
+      "pub_date": "2026-12-26T18:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 139,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Roughly Here",
+        "network latency",
+        "geolocation",
+        "VPN"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "title_display": "Ask HN: What is with the whole stop reading code posts?",
+      "link": "https://news.ycombinator.com/item?id=51063238",
+      "pub_date": "2026-12-26T17:40:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 256,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "LLMs",
+        "AI agents",
+        "code review"
+      ],
+      "rank": 2
+    },
     {
       "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
       "title_display": "Using Opus 5.6? Check your projects/skills with another provider immediately",
@@ -22,7 +59,7 @@
         "Claude Code",
         "AI alignment"
       ],
-      "rank": 1
+      "rank": 3
     },
     {
       "title": "Everyone is building something and no one is using anything",
@@ -41,7 +78,7 @@
         "The Lean Startup",
         "Rust"
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
@@ -60,7 +97,45 @@
         "language model",
         "reasoning model"
       ],
-      "rank": 3
+      "rank": 5
+    },
+    {
+      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+      "title_display": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+      "link": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+      "pub_date": "2026-12-26T15:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 130,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Maxell",
+        "CD",
+        "DVD",
+        "Blu-ray"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "Ask HN: Why are phone networks not compromised yet?",
+      "title_display": "Ask HN: Why are phone networks not compromised yet?",
+      "link": "https://news.ycombinator.com/item?id=51061126",
+      "pub_date": "2026-12-26T14:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 135,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "phone networks",
+        "telecommunications",
+        "SMS",
+        "MFA"
+      ],
+      "rank": 7
     },
     {
       "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
@@ -79,7 +154,7 @@
         "LVGL",
         "ESP32"
       ],
-      "rank": 4
+      "rank": 8
     }
   ]
 }
