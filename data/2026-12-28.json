@@ -3,8 +3,46 @@
   "total_feeds": 95,
   "success_feeds": 89,
   "total_articles": 3602,
-  "filtered_articles": 35,
+  "filtered_articles": 34,
   "articles": [
+    {
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "title_display": "Pulling Up the Ladder, Locking Down the Future",
+      "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "pub_date": "2026-12-27T17:10:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 378,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "LLM",
+        "Anthropic",
+        "open-weight models",
+        "pre-training"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "title_display": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "link": "https://tinyapps.org/",
+      "pub_date": "2026-12-27T14:50:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 192,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "Tinyapps.org",
+        "Windows",
+        "macOS",
+        "static linking"
+      ],
+      "rank": 2
+    },
     {
       "title": "Asahi Linux Progress Linux 7.4",
       "title_display": "Asahi Linux Progress Linux 7.4",
@@ -13,8 +51,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 167,
-      "score": 27,
+      "hn_points": 374,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Asahi Linux",
@@ -22,7 +60,25 @@
         "Linux",
         "Aurora Silicon"
       ],
-      "rank": 1
+      "rank": 3
+    },
+    {
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "title_display": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "pub_date": "2026-12-27T08:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 131,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Intel",
+        "GPU D270",
+        "AI models"
+      ],
+      "rank": 4
     },
     {
       "title": "Dav1d 1.6.0 Concorde",
@@ -41,7 +97,7 @@
         "VideoLAN",
         "software decoding"
       ],
-      "rank": 2
+      "rank": 5
     },
     {
       "title": "OSAI Defense: AI You Control, Not AI That Controls You",
@@ -60,7 +116,7 @@
         "model weights",
         "Eric S. Raymond"
       ],
-      "rank": 3
+      "rank": 6
     },
     {
       "title": "Dither is a programming language for creative coding",
@@ -79,7 +135,7 @@
         "p5.js",
         "Processing"
       ],
-      "rank": 4
+      "rank": 7
     }
   ]
 }
