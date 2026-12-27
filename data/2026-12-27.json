@@ -2,9 +2,47 @@
   "date": "2026-12-27",
   "total_feeds": 95,
   "success_feeds": 89,
-  "total_articles": 3598,
-  "filtered_articles": 24,
+  "total_articles": 3603,
+  "filtered_articles": 25,
   "articles": [
+    {
+      "title": "C/C++: Faster Than Light Compiler",
+      "title_display": "C/C++: Faster Than Light Compiler",
+      "link": "https://rysana.com/ftlc",
+      "pub_date": "2026-12-26T21:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 128,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "FTLC",
+        "C++",
+        "C++23",
+        "GCC"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "title_display": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "link": "https://github.com/bazelbuild/bazel/issues/32824",
+      "pub_date": "2026-12-26T20:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 157,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Bazel",
+        "Rust",
+        "Java",
+        "Project Skymetal"
+      ],
+      "rank": 2
+    },
     {
       "title": "Roughly Here: Finds where you are from network delay alone",
       "title_display": "Roughly Here: Finds where you are from network delay alone",
@@ -13,8 +51,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 139,
-      "score": 26,
+      "hn_points": 243,
+      "score": 29,
       "category": "other",
       "keywords": [
         "Roughly Here",
@@ -22,7 +60,7 @@
         "geolocation",
         "VPN"
       ],
-      "rank": 1
+      "rank": 3
     },
     {
       "title": "Proxmox VE flaw lets container console users run commands as root on the host",
@@ -41,7 +79,7 @@
         "SpiceTerm",
         "LXC"
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "title": "Ask HN: What is with the whole stop reading code posts?",
@@ -59,7 +97,7 @@
         "AI agents",
         "code review"
       ],
-      "rank": 3
+      "rank": 5
     },
     {
       "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
@@ -78,7 +116,7 @@
         "Claude Code",
         "AI alignment"
       ],
-      "rank": 4
+      "rank": 6
     },
     {
       "title": "Everyone is building something and no one is using anything",
@@ -97,7 +135,7 @@
         "The Lean Startup",
         "Rust"
       ],
-      "rank": 5
+      "rank": 7
     },
     {
       "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
@@ -116,7 +154,7 @@
         "language model",
         "reasoning model"
       ],
-      "rank": 6
+      "rank": 8
     },
     {
       "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
@@ -135,7 +173,7 @@
         "DVD",
         "Blu-ray"
       ],
-      "rank": 7
+      "rank": 9
     },
     {
       "title": "Ask HN: Why are phone networks not compromised yet?",
@@ -154,7 +192,7 @@
         "SMS",
         "MFA"
       ],
-      "rank": 8
+      "rank": 10
     },
     {
       "title": "London's facial recognition cameras blur the lines between security and privacy",
@@ -173,7 +211,7 @@
         "surveillance",
         "privacy"
       ],
-      "rank": 9
+      "rank": 11
     },
     {
       "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
@@ -192,7 +230,7 @@
         "LVGL",
         "ESP32"
       ],
-      "rank": 10
+      "rank": 12
     }
   ]
 }
