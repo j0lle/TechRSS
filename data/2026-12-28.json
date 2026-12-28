@@ -1,10 +1,29 @@
 {
   "date": "2026-12-28",
   "total_feeds": 95,
-  "success_feeds": 89,
-  "total_articles": 3603,
+  "success_feeds": 88,
+  "total_articles": 3573,
   "filtered_articles": 30,
   "articles": [
+    {
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "title_display": "M4 Max on Linux: up to 2.8× the battery life",
+      "link": "https://axxzywastaken.github.io/aurora-feed/",
+      "pub_date": "2026-12-28T01:20:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 368,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "M4 Max",
+        "Linux",
+        "macOS",
+        "Apple"
+      ],
+      "rank": 1
+    },
     {
       "title": "Pulling Up the Ladder, Locking Down the Future",
       "title_display": "Pulling Up the Ladder, Locking Down the Future",
@@ -13,7 +32,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 378,
+      "hn_points": 1395,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -22,7 +41,7 @@
         "open-weight models",
         "pre-training"
       ],
-      "rank": 1
+      "rank": 2
     },
     {
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
@@ -41,7 +60,25 @@
         "macOS",
         "static linking"
       ],
-      "rank": 2
+      "rank": 3
+    },
+    {
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "title_display": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "link": "https://github.com/LewisOrton/tailremote",
+      "pub_date": "2026-12-27T14:30:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 130,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Tailremote",
+        "WebRTC",
+        "desktop streaming"
+      ],
+      "rank": 4
     },
     {
       "title": "Asahi Linux Progress Linux 7.4",
@@ -60,7 +97,7 @@
         "Linux",
         "Aurora Silicon"
       ],
-      "rank": 3
+      "rank": 5
     },
     {
       "title": "Intel GPU D270: Software Ready for Evolving AI Models",
@@ -78,7 +115,7 @@
         "GPU D270",
         "AI models"
       ],
-      "rank": 4
+      "rank": 6
     },
     {
       "title": "Dav1d 1.6.0 Concorde",
@@ -97,7 +134,7 @@
         "VideoLAN",
         "software decoding"
       ],
-      "rank": 5
+      "rank": 7
     },
     {
       "title": "OSAI Defense: AI You Control, Not AI That Controls You",
@@ -116,7 +153,7 @@
         "model weights",
         "Eric S. Raymond"
       ],
-      "rank": 6
+      "rank": 8
     },
     {
       "title": "Dither is a programming language for creative coding",
@@ -135,7 +172,7 @@
         "p5.js",
         "Processing"
       ],
-      "rank": 7
+      "rank": 9
     }
   ]
 }
