@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-30",
+  "total_feeds": 95,
+  "success_feeds": 89,
+  "total_articles": 3602,
+  "filtered_articles": 33,
+  "articles": [
+    {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "title_display": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "link": "https://github.com/simeronAI/marlin",
+      "pub_date": "2026-12-29T16:00:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 270,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "Marlin-4B",
+        "SimeronAI",
+        "Qwen3.5",
+        "Mistral Small"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "title_display": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "pub_date": "2026-12-29T14:30:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 636,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "Gemini 4 Hydrogen",
+        "Gemini 4 Carbon"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
+      "title_display": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
+      "link": "https://github.com/constantterm/gln",
+      "pub_date": "2026-12-29T14:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 154,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Langlands program",
+        "Grand Riemann Hypothesis",
+        "GLₙ",
+        "number fields"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "title_display": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "pub_date": "2026-12-29T11:50:12.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 337,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Sony",
+        "PlayStation",
+        "AI",
+        "privacy policy"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "rm -rf /usr (2011)",
+      "title_display": "rm -rf /usr (2011)",
+      "link": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "pub_date": "2026-12-29T05:40:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 125,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Bumblebee",
+        "GitHub",
+        "rm",
+        "shell scripts"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "NetBSD: The operating system that refuses to retire",
+      "title_display": "NetBSD: The operating system that refuses to retire",
+      "link": "https://yespress.io/netbsd",
+      "pub_date": "2026-12-29T05:10:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 132,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "NetBSD",
+        "BSD",
+        "LLMs",
+        "Copilot"
+      ],
+      "rank": 6
+    },
+    {
+      "title": "Inference Cooperative",
+      "title_display": "Inference Cooperative",
+      "link": "https://inference.coop/",
+      "pub_date": "2026-12-29T01:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 120,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "Inference Cooperative",
+        "OpenCollective",
+        "OpenRouter",
+        "GPU inference"
+      ],
+      "rank": 7
+    }
+  ]
+}
