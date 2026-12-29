@@ -2,9 +2,47 @@
   "date": "2026-12-29",
   "total_feeds": 95,
   "success_feeds": 89,
-  "total_articles": 3604,
-  "filtered_articles": 33,
+  "total_articles": 3602,
+  "filtered_articles": 29,
   "articles": [
+    {
+      "title": "Lockfree Programming: A Mental Model",
+      "title_display": "Lockfree Programming: A Mental Model",
+      "link": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "pub_date": "2026-12-29T02:00:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 144,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Lock-free programming",
+        "Concurrency",
+        "Memory model",
+        "C"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "title_display": "The recovery of the Morris Worm's original source code, after 38 years",
+      "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "pub_date": "2026-12-29T01:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 181,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Morris Worm",
+        "Robert Morris",
+        "MIT",
+        "Cornell"
+      ],
+      "rank": 2
+    },
     {
       "title": "Fraude – Anthropic Wall of Shame",
       "title_display": "Fraude – Anthropic Wall of Shame",
@@ -22,7 +60,7 @@
         "Gemini",
         "Astra"
       ],
-      "rank": 1
+      "rank": 3
     },
     {
       "title": "Check if Claude's trojan ran on your device",
@@ -32,7 +70,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 486,
+      "hn_points": 835,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -41,7 +79,26 @@
         "Claude Desktop",
         "Umber Finch"
       ],
-      "rank": 2
+      "rank": 4
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "title_display": "Linux man-pages are no longer maintained due to lack of funding",
+      "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "pub_date": "2026-12-28T20:30:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 742,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Linux",
+        "Linux man-pages",
+        "glibc",
+        "Linux kernel"
+      ],
+      "rank": 5
     },
     {
       "title": "I am still not convinced",
@@ -60,7 +117,7 @@
         "OpenAI",
         "Anthropic"
       ],
-      "rank": 3
+      "rank": 6
     },
     {
       "title": "Geoffrey Hinton wants open weights banned",
@@ -78,7 +135,7 @@
         "open weights",
         "AI"
       ],
-      "rank": 4
+      "rank": 7
     },
     {
       "title": "Major Breach of Ansible's Official Registry",
@@ -97,7 +154,7 @@
         "package repositories",
         "AI agents"
       ],
-      "rank": 5
+      "rank": 8
     },
     {
       "title": "Claymation with Three.js",
@@ -107,7 +164,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 371,
+      "hn_points": 684,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -115,7 +172,7 @@
         "Claymation",
         "AI"
       ],
-      "rank": 6
+      "rank": 9
     },
     {
       "title": "Magic the Gathering and D&D staff have unionized",
@@ -134,7 +191,7 @@
         "Wizards of the Coast",
         "Daybreak Games"
       ],
-      "rank": 7
+      "rank": 10
     },
     {
       "title": "I Give Up on Games",
@@ -152,7 +209,7 @@
         "game development",
         "game programming"
       ],
-      "rank": 8
+      "rank": 11
     },
     {
       "title": "Playing Chess with Astra and Fable",
@@ -171,7 +228,7 @@
         "chess",
         "LLM"
       ],
-      "rank": 9
+      "rank": 12
     },
     {
       "title": "FM Radio Cartridge for Game Boy",
@@ -189,7 +246,7 @@
         "FM radio",
         "Nintendo"
       ],
-      "rank": 10
+      "rank": 13
     },
     {
       "title": "University of Arizona Systems Down After Cybersecurity Incident",
@@ -206,7 +263,7 @@
         "University of Arizona",
         "cybersecurity incident"
       ],
-      "rank": 11
+      "rank": 14
     },
     {
       "title": "My Little Software Factory",
@@ -225,7 +282,7 @@
         "coding agents",
         "Kubernetes"
       ],
-      "rank": 12
+      "rank": 15
     }
   ]
 }
