@@ -6,6 +6,63 @@
   "filtered_articles": 33,
   "articles": [
     {
+      "title": "Fraude – Anthropic Wall of Shame",
+      "title_display": "Fraude – Anthropic Wall of Shame",
+      "link": "https://edison-land.github.io/fraude/?lang=en",
+      "pub_date": "2026-12-28T22:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 399,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Anthropic",
+        "AI",
+        "Gemini",
+        "Astra"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Check if Claude's trojan ran on your device",
+      "title_display": "Check if Claude's trojan ran on your device",
+      "link": "https://github.com/LayoutXML/Umber-Finch-check",
+      "pub_date": "2026-12-28T21:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 486,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "Claude Desktop",
+        "Umber Finch"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "I am still not convinced",
+      "title_display": "I am still not convinced",
+      "link": "https://news.ycombinator.com/item?id=51092820",
+      "pub_date": "2026-12-28T19:50:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 217,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "AI",
+        "LLM",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "rank": 3
+    },
+    {
       "title": "Geoffrey Hinton wants open weights banned",
       "title_display": "Geoffrey Hinton wants open weights banned",
       "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
@@ -13,15 +70,34 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 133,
-      "score": 26,
+      "hn_points": 240,
+      "score": 29,
       "category": "other",
       "keywords": [
         "Geoffrey Hinton",
         "open weights",
         "AI"
       ],
-      "rank": 1
+      "rank": 4
+    },
+    {
+      "title": "Major Breach of Ansible's Official Registry",
+      "title_display": "Major Breach of Ansible's Official Registry",
+      "link": "https://lava.security/blog/ansible-galaxy-compromise",
+      "pub_date": "2026-12-28T18:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 304,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Ansible Galaxy",
+        "Ansible",
+        "package repositories",
+        "AI agents"
+      ],
+      "rank": 5
     },
     {
       "title": "Claymation with Three.js",
@@ -39,7 +115,7 @@
         "Claymation",
         "AI"
       ],
-      "rank": 2
+      "rank": 6
     },
     {
       "title": "Magic the Gathering and D&D staff have unionized",
@@ -58,7 +134,7 @@
         "Wizards of the Coast",
         "Daybreak Games"
       ],
-      "rank": 3
+      "rank": 7
     },
     {
       "title": "I Give Up on Games",
@@ -76,7 +152,7 @@
         "game development",
         "game programming"
       ],
-      "rank": 4
+      "rank": 8
     },
     {
       "title": "Playing Chess with Astra and Fable",
@@ -95,7 +171,7 @@
         "chess",
         "LLM"
       ],
-      "rank": 5
+      "rank": 9
     },
     {
       "title": "FM Radio Cartridge for Game Boy",
@@ -113,7 +189,7 @@
         "FM radio",
         "Nintendo"
       ],
-      "rank": 6
+      "rank": 10
     },
     {
       "title": "University of Arizona Systems Down After Cybersecurity Incident",
@@ -130,7 +206,7 @@
         "University of Arizona",
         "cybersecurity incident"
       ],
-      "rank": 7
+      "rank": 11
     },
     {
       "title": "My Little Software Factory",
@@ -149,7 +225,7 @@
         "coding agents",
         "Kubernetes"
       ],
-      "rank": 8
+      "rank": 12
     }
   ]
 }
