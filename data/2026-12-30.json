@@ -3,8 +3,101 @@
   "total_feeds": 95,
   "success_feeds": 89,
   "total_articles": 3602,
-  "filtered_articles": 33,
+  "filtered_articles": 35,
   "articles": [
+    {
+      "title": "Ask HN: Best short but information dense books?",
+      "title_display": "Ask HN: Best short but information dense books?",
+      "link": "https://news.ycombinator.com/item?id=51109767",
+      "pub_date": "2026-12-29T21:50:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 220,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "The C Programming Language",
+        "Kernighan and Ritchie"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "title_display": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "pub_date": "2026-12-29T20:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 138,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "ConfusedTCP",
+        "Linux kernel",
+        "TCP",
+        "IPv6"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "The great de-skilling of tech workers",
+      "title_display": "The great de-skilling of tech workers",
+      "link": "https://johncodes.com/archive/2026/12-29-im-angry/",
+      "pub_date": "2026-12-29T19:40:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 143,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "AI",
+        "LLMs",
+        "software engineering",
+        "programming"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "title_display": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "link": "https://osano.ai/words/anthropic-is-evil",
+      "pub_date": "2026-12-29T19:20:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 491,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Claude Code",
+        "Osano"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "title_display": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "link": "https://github.com/kpdyer/dualcoll",
+      "pub_date": "2026-12-29T18:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 134,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "MD5",
+        "SHA-1",
+        "SHA-0",
+        "dualcoll"
+      ],
+      "rank": 5
+    },
     {
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
       "title_display": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
@@ -13,8 +106,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 270,
-      "score": 29,
+      "hn_points": 374,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Marlin-4B",
@@ -22,7 +115,7 @@
         "Qwen3.5",
         "Mistral Small"
       ],
-      "rank": 1
+      "rank": 6
     },
     {
       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
@@ -32,7 +125,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 636,
+      "hn_points": 1407,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -41,7 +134,7 @@
         "Gemini 4 Hydrogen",
         "Gemini 4 Carbon"
       ],
-      "rank": 2
+      "rank": 7
     },
     {
       "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
@@ -51,8 +144,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 154,
-      "score": 27,
+      "hn_points": 257,
+      "score": 29,
       "category": "other",
       "keywords": [
         "Langlands program",
@@ -60,7 +153,7 @@
         "GLₙ",
         "number fields"
       ],
-      "rank": 3
+      "rank": 8
     },
     {
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
@@ -70,7 +163,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 337,
+      "hn_points": 648,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -79,7 +172,7 @@
         "AI",
         "privacy policy"
       ],
-      "rank": 4
+      "rank": 9
     },
     {
       "title": "rm -rf /usr (2011)",
@@ -98,7 +191,7 @@
         "rm",
         "shell scripts"
       ],
-      "rank": 5
+      "rank": 10
     },
     {
       "title": "NetBSD: The operating system that refuses to retire",
@@ -117,7 +210,7 @@
         "LLMs",
         "Copilot"
       ],
-      "rank": 6
+      "rank": 11
     },
     {
       "title": "Inference Cooperative",
@@ -136,7 +229,7 @@
         "OpenRouter",
         "GPU inference"
       ],
-      "rank": 7
+      "rank": 12
     }
   ]
 }
