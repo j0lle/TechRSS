@@ -1,10 +1,64 @@
 {
   "date": "2026-12-31",
   "total_feeds": 95,
-  "success_feeds": 91,
-  "total_articles": 3634,
-  "filtered_articles": 34,
+  "success_feeds": 88,
+  "total_articles": 3571,
+  "filtered_articles": 33,
   "articles": [
+    {
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "title_display": "ARMing Java: digging into an obscure hardware JVM",
+      "link": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "pub_date": "2026-12-30T18:40:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 120,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "Jazelle",
+        "ARM",
+        "Java",
+        "JVM"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "title_display": "Shrooms.md – recreational drugs for your agent",
+      "link": "https://github.com/xraymemory/shrooms.md",
+      "pub_date": "2026-12-30T17:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 211,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "Shrooms.md",
+        "AI agents",
+        "xraymemory"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "title_display": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "link": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "pub_date": "2026-12-30T14:20:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 144,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "The New York Times",
+        "Titanic"
+      ],
+      "rank": 3
+    },
     {
       "title": "Show HN: Websites that closed for the holidays for security reasons",
       "title_display": "Show HN: Websites that closed for the holidays for security reasons",
@@ -13,8 +67,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 160,
-      "score": 27,
+      "hn_points": 266,
+      "score": 29,
       "category": "other",
       "keywords": [
         "cybersecurity",
@@ -22,7 +76,7 @@
         "German universities",
         "LMU Munich"
       ],
-      "rank": 1
+      "rank": 4
     },
     {
       "title": "A fast, formally verified, and trustworthy Wasm compiler",
@@ -41,7 +95,7 @@
         "WasmCert",
         "W2F"
       ],
-      "rank": 2
+      "rank": 5
     },
     {
       "title": "Beating Neural Nets with Code",
@@ -51,14 +105,14 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 137,
-      "score": 26,
+      "hn_points": 247,
+      "score": 29,
       "category": "other",
       "keywords": [
         "Neural networks",
         "Reinforcement learning"
       ],
-      "rank": 3
+      "rank": 6
     }
   ]
 }
