@@ -2,9 +2,101 @@
   "date": "2026-12-30",
   "total_feeds": 95,
   "success_feeds": 89,
-  "total_articles": 3602,
-  "filtered_articles": 35,
+  "total_articles": 3600,
+  "filtered_articles": 40,
   "articles": [
+    {
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "title_display": "Happy 17th Birthday to Krebsonsecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "pub_date": "2026-12-29T23:50:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 222,
+      "score": 28,
+      "category": "other",
+      "keywords": [
+        "KrebsOnSecurity"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "The next wave of software innovation will come from removing layers",
+      "title_display": "The next wave of software innovation will come from removing layers",
+      "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "pub_date": "2026-12-29T23:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 242,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "AI agents",
+        "abstraction",
+        "agentic coding",
+        "LLMs"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Why is everyone making the same game?",
+      "title_display": "Why is everyone making the same game?",
+      "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "pub_date": "2026-12-29T23:00:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 389,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "LLMs",
+        "AI-generated games",
+        "game development",
+        "Astrocade"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "EWM – Emacs Wayland Manager",
+      "title_display": "EWM – Emacs Wayland Manager",
+      "link": "https://codeberg.org/ezemtsov/ewm",
+      "pub_date": "2026-12-29T22:10:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 150,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "EWM",
+        "Emacs",
+        "Wayland",
+        "Codeberg"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "title_display": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "pub_date": "2026-12-29T22:00:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 281,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "QR code",
+        "Masahiro Hara",
+        "Go",
+        "Reed-Solomon coding"
+      ],
+      "rank": 5
+    },
     {
       "title": "Ask HN: Best short but information dense books?",
       "title_display": "Ask HN: Best short but information dense books?",
@@ -13,14 +105,14 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 220,
-      "score": 28,
+      "hn_points": 328,
+      "score": 30,
       "category": "other",
       "keywords": [
         "The C Programming Language",
         "Kernighan and Ritchie"
       ],
-      "rank": 1
+      "rank": 6
     },
     {
       "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
@@ -39,7 +131,7 @@
         "TCP",
         "IPv6"
       ],
-      "rank": 2
+      "rank": 7
     },
     {
       "title": "The great de-skilling of tech workers",
@@ -58,7 +150,7 @@
         "software engineering",
         "programming"
       ],
-      "rank": 3
+      "rank": 8
     },
     {
       "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
@@ -77,7 +169,7 @@
         "Claude Code",
         "Osano"
       ],
-      "rank": 4
+      "rank": 9
     },
     {
       "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
@@ -96,7 +188,7 @@
         "SHA-0",
         "dualcoll"
       ],
-      "rank": 5
+      "rank": 10
     },
     {
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
@@ -115,7 +207,7 @@
         "Qwen3.5",
         "Mistral Small"
       ],
-      "rank": 6
+      "rank": 11
     },
     {
       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
@@ -134,7 +226,7 @@
         "Gemini 4 Hydrogen",
         "Gemini 4 Carbon"
       ],
-      "rank": 7
+      "rank": 12
     },
     {
       "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
@@ -153,7 +245,26 @@
         "GLₙ",
         "number fields"
       ],
-      "rank": 8
+      "rank": 13
+    },
+    {
+      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "title_display": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "link": "https://github.com/ReBIOS-Project/ReBIOS",
+      "pub_date": "2026-12-29T12:20:16.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 120,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "ReBIOS",
+        "UEFI",
+        "BIOS",
+        "CSM"
+      ],
+      "rank": 14
     },
     {
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
@@ -172,7 +283,7 @@
         "AI",
         "privacy policy"
       ],
-      "rank": 9
+      "rank": 15
     },
     {
       "title": "rm -rf /usr (2011)",
@@ -191,7 +302,7 @@
         "rm",
         "shell scripts"
       ],
-      "rank": 10
+      "rank": 16
     },
     {
       "title": "NetBSD: The operating system that refuses to retire",
@@ -210,7 +321,7 @@
         "LLMs",
         "Copilot"
       ],
-      "rank": 11
+      "rank": 17
     },
     {
       "title": "Inference Cooperative",
@@ -229,7 +340,7 @@
         "OpenRouter",
         "GPU inference"
       ],
-      "rank": 12
+      "rank": 18
     }
   ]
 }
