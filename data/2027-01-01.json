@@ -1,0 +1,123 @@
+{
+  "date": "2027-01-01",
+  "total_feeds": 95,
+  "success_feeds": 89,
+  "total_articles": 3608,
+  "filtered_articles": 45,
+  "articles": [
+    {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "title_display": "ChatGPT Desktop uploads local code with training and analytics off",
+      "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "pub_date": "2026-12-31T15:10:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 170,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "ChatGPT",
+        "OpenAI",
+        "ChatGPT Desktop",
+        "Astra"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Performance Prompts",
+      "title_display": "Performance Prompts",
+      "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "pub_date": "2026-12-31T13:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 165,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Brendan Gregg",
+        "LLM",
+        "profiling",
+        "hardware counters"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "title_display": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "pub_date": "2026-12-31T10:20:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 367,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "AI-generated content",
+        "disinformation",
+        "Sri Lanka",
+        "United Kingdom"
+      ],
+      "rank": 3
+    },
+    {
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "title_display": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "pub_date": "2026-12-31T10:00:17.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 143,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Chromium",
+        "F-Droid",
+        "Google Chrome",
+        "Android"
+      ],
+      "rank": 4
+    },
+    {
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "title_display": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "link": "https://github.com/sunmodza/picgrep",
+      "pub_date": "2026-12-31T10:00:16.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 127,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "picgrep",
+        "ripgrep",
+        "CLIP",
+        "OCR"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
+      "title_display": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
+      "link": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "pub_date": "2026-12-31T08:10:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 347,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "WhatsApp",
+        "Meta",
+        "end-to-end encryption",
+        "metadata"
+      ],
+      "rank": 6
+    }
+  ]
+}
