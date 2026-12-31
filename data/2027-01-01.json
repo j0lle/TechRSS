@@ -1,10 +1,67 @@
 {
   "date": "2027-01-01",
   "total_feeds": 95,
-  "success_feeds": 89,
-  "total_articles": 3608,
-  "filtered_articles": 45,
+  "success_feeds": 88,
+  "total_articles": 3578,
+  "filtered_articles": 48,
   "articles": [
+    {
+      "title": "Grok 5",
+      "title_display": "Grok 5",
+      "link": "https://spacexsi.com/news/grok-5",
+      "pub_date": "2026-12-31T21:00:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 482,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Grok 5",
+        "SpaceX Super Intelligence",
+        "Grok",
+        "Anthropic"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "title_display": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "pub_date": "2026-12-31T19:20:12.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 280,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Anthropic",
+        "Democratic Party",
+        "U.S. House of Representatives",
+        "campaign finance"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "title_display": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "link": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "pub_date": "2026-12-31T15:50:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 125,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "iPhone",
+        "AI",
+        "vinyl record",
+        "LLM"
+      ],
+      "rank": 3
+    },
     {
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "title_display": "ChatGPT Desktop uploads local code with training and analytics off",
@@ -13,8 +70,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 170,
-      "score": 27,
+      "hn_points": 792,
+      "score": 30,
       "category": "other",
       "keywords": [
         "ChatGPT",
@@ -22,7 +79,45 @@
         "ChatGPT Desktop",
         "Astra"
       ],
-      "rank": 1
+      "rank": 4
+    },
+    {
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "title_display": "\"Good Enough\" Local Inference on Mac",
+      "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "pub_date": "2026-12-31T15:00:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 155,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "local inference",
+        "Mac",
+        "Qwen4",
+        "Qwen3.6"
+      ],
+      "rank": 5
+    },
+    {
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "title_display": "9,502 programming languages in one self-reproducing loop",
+      "link": "https://ghuntley.com/quine/",
+      "pub_date": "2026-12-31T14:00:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 140,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Quine",
+        "Blood",
+        "WebAssembly",
+        "Python"
+      ],
+      "rank": 6
     },
     {
       "title": "Performance Prompts",
@@ -32,8 +127,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 165,
-      "score": 27,
+      "hn_points": 266,
+      "score": 29,
       "category": "other",
       "keywords": [
         "Brendan Gregg",
@@ -41,7 +136,7 @@
         "profiling",
         "hardware counters"
       ],
-      "rank": 2
+      "rank": 7
     },
     {
       "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
@@ -60,7 +155,7 @@
         "Sri Lanka",
         "United Kingdom"
       ],
-      "rank": 3
+      "rank": 8
     },
     {
       "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
@@ -70,8 +165,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 143,
-      "score": 26,
+      "hn_points": 246,
+      "score": 29,
       "category": "other",
       "keywords": [
         "Chromium",
@@ -79,7 +174,7 @@
         "Google Chrome",
         "Android"
       ],
-      "rank": 4
+      "rank": 9
     },
     {
       "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
@@ -98,7 +193,7 @@
         "CLIP",
         "OCR"
       ],
-      "rank": 5
+      "rank": 10
     },
     {
       "title": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
@@ -117,7 +212,7 @@
         "end-to-end encryption",
         "metadata"
       ],
-      "rank": 6
+      "rank": 11
     }
   ]
 }
