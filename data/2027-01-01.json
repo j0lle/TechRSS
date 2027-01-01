@@ -1,10 +1,48 @@
 {
   "date": "2027-01-01",
   "total_feeds": 95,
-  "success_feeds": 88,
-  "total_articles": 3578,
-  "filtered_articles": 48,
+  "success_feeds": 91,
+  "total_articles": 3642,
+  "filtered_articles": 51,
   "articles": [
+    {
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "title_display": "Ask HN: Good Alternatives to Claude?",
+      "link": "https://news.ycombinator.com/item?id=51139409",
+      "pub_date": "2027-01-01T00:30:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 182,
+      "score": 27,
+      "category": "other",
+      "keywords": [
+        "Claude",
+        "Gemini",
+        "OpenRouter",
+        "DeepSeek"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "title_display": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "link": "https://news.ycombinator.com/item?id=51139671",
+      "pub_date": "2026-12-31T23:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 365,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "Opus 5.5",
+        "software licenses"
+      ],
+      "rank": 2
+    },
     {
       "title": "Grok 5",
       "title_display": "Grok 5",
@@ -13,7 +51,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 482,
+      "hn_points": 831,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -22,7 +60,7 @@
         "Grok",
         "Anthropic"
       ],
-      "rank": 1
+      "rank": 3
     },
     {
       "title": "Every new Democrat in the House has campaign money from people at Anthropic",
@@ -41,7 +79,26 @@
         "U.S. House of Representatives",
         "campaign finance"
       ],
-      "rank": 2
+      "rank": 4
+    },
+    {
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "title_display": "Nimony 6.0.0 – The final evolution of Nim",
+      "link": "https://nimony.org/version_6_0_0.html",
+      "pub_date": "2026-12-31T17:00:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 146,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Nimony",
+        "Nim",
+        "AI",
+        "compiler plugins"
+      ],
+      "rank": 5
     },
     {
       "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
@@ -60,7 +117,7 @@
         "vinyl record",
         "LLM"
       ],
-      "rank": 3
+      "rank": 6
     },
     {
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
@@ -70,7 +127,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 792,
+      "hn_points": 1272,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -79,7 +136,7 @@
         "ChatGPT Desktop",
         "Astra"
       ],
-      "rank": 4
+      "rank": 7
     },
     {
       "title": "\"Good Enough\" Local Inference on Mac",
@@ -89,8 +146,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 155,
-      "score": 27,
+      "hn_points": 255,
+      "score": 29,
       "category": "other",
       "keywords": [
         "local inference",
@@ -98,7 +155,7 @@
         "Qwen4",
         "Qwen3.6"
       ],
-      "rank": 5
+      "rank": 8
     },
     {
       "title": "9,502 programming languages in one self-reproducing loop",
@@ -117,7 +174,7 @@
         "WebAssembly",
         "Python"
       ],
-      "rank": 6
+      "rank": 9
     },
     {
       "title": "Performance Prompts",
@@ -136,7 +193,7 @@
         "profiling",
         "hardware counters"
       ],
-      "rank": 7
+      "rank": 10
     },
     {
       "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
@@ -155,7 +212,7 @@
         "Sri Lanka",
         "United Kingdom"
       ],
-      "rank": 8
+      "rank": 11
     },
     {
       "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
@@ -174,7 +231,7 @@
         "Google Chrome",
         "Android"
       ],
-      "rank": 9
+      "rank": 12
     },
     {
       "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
@@ -193,7 +250,7 @@
         "CLIP",
         "OCR"
       ],
-      "rank": 10
+      "rank": 13
     },
     {
       "title": "WhatsApp's Metadata Collection Undermines End-to-End Encryption",
@@ -212,7 +269,7 @@
         "end-to-end encryption",
         "metadata"
       ],
-      "rank": 11
+      "rank": 14
     }
   ]
 }
