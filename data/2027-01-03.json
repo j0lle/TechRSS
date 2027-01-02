@@ -1,0 +1,66 @@
+{
+  "date": "2027-01-03",
+  "total_feeds": 95,
+  "success_feeds": 88,
+  "total_articles": 3580,
+  "filtered_articles": 36,
+  "articles": [
+    {
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "title_display": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "link": "https://font.subf.dev/?v=8",
+      "pub_date": "2027-01-02T09:00:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 132,
+      "score": 26,
+      "category": "other",
+      "keywords": [
+        "Maple Mono",
+        "JetBrains Mono",
+        "Nerd Fonts",
+        "Source Code Pro"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "title_display": "Blood language: More sweat and tears than proper benchmarking",
+      "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "pub_date": "2027-01-02T07:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 356,
+      "score": 30,
+      "category": "other",
+      "keywords": [
+        "Blood",
+        "Rust",
+        "Cranelift",
+        "Cargo"
+      ],
+      "rank": 2
+    },
+    {
+      "title": "3D printing: How we print our own server parts",
+      "title_display": "3D printing: How we print our own server parts",
+      "link": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "pub_date": "2027-01-02T05:50:13.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 229,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "Hetzner",
+        "3D printing",
+        "PETG",
+        "Prusa"
+      ],
+      "rank": 3
+    }
+  ]
+}
