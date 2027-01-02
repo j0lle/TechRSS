@@ -1,10 +1,47 @@
 {
   "date": "2027-01-02",
   "total_feeds": 95,
-  "success_feeds": 88,
-  "total_articles": 3579,
-  "filtered_articles": 34,
+  "success_feeds": 89,
+  "total_articles": 3610,
+  "filtered_articles": 38,
   "articles": [
+    {
+      "title": "Turn your Mermaid architecture into claymotion",
+      "title_display": "Turn your Mermaid architecture into claymotion",
+      "link": "https://suvirbhargav.github.io/claymaid/",
+      "pub_date": "2027-01-02T08:20:14.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 104,
+      "score": 25,
+      "category": "other",
+      "keywords": [
+        "Mermaid",
+        "Claymotion",
+        "Claymaid"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "title_display": "Vim flaw allows Linux, macOS command execution when opening files",
+      "link": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "pub_date": "2027-01-01T22:50:15.000Z",
+      "summary": "",
+      "source_name": "Hacker News",
+      "source_type": "hn",
+      "hn_points": 240,
+      "score": 29,
+      "category": "other",
+      "keywords": [
+        "Vim",
+        "Neovim",
+        "Linux",
+        "macOS"
+      ],
+      "rank": 2
+    },
     {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "title_display": "Ask HN: What tools are you using to avoid AI lock in?",
@@ -13,8 +50,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 185,
-      "score": 27,
+      "hn_points": 302,
+      "score": 30,
       "category": "other",
       "keywords": [
         "AI lock-in",
@@ -22,7 +59,7 @@
         "local models",
         "GitHub Copilot"
       ],
-      "rank": 1
+      "rank": 3
     },
     {
       "title": "Detecting speech without AI in just 18 KiB of C",
@@ -41,7 +78,7 @@
         "digital signal processing",
         "C"
       ],
-      "rank": 2
+      "rank": 4
     },
     {
       "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
@@ -60,7 +97,7 @@
         "CPU pipeline",
         "Matt Godbolt"
       ],
-      "rank": 3
+      "rank": 5
     },
     {
       "title": "Travis CI shutting down by July 2027",
@@ -70,8 +107,8 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 230,
-      "score": 29,
+      "hn_points": 331,
+      "score": 30,
       "category": "other",
       "keywords": [
         "Travis CI",
@@ -79,7 +116,7 @@
         "GitHub Actions",
         "GitHub"
       ],
-      "rank": 4
+      "rank": 6
     },
     {
       "title": "TRELLIS.3",
@@ -89,7 +126,7 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 329,
+      "hn_points": 702,
       "score": 30,
       "category": "other",
       "keywords": [
@@ -98,7 +135,7 @@
         "3D generation",
         "voxel grid"
       ],
-      "rank": 5
+      "rank": 7
     },
     {
       "title": "What If the Bottleneck Is Software Demand, Not Supply?",
@@ -116,7 +153,7 @@
         "App Store",
         "software development"
       ],
-      "rank": 6
+      "rank": 8
     },
     {
       "title": "Ask HN: What career will you switch to when AI replaces developers?",
@@ -134,7 +171,7 @@
         "developers",
         "career switching"
       ],
-      "rank": 7
+      "rank": 9
     },
     {
       "title": "Tell HN: You can't ever change your Anthropic email",
@@ -153,7 +190,7 @@
         "Codex",
         "Google"
       ],
-      "rank": 8
+      "rank": 10
     },
     {
       "title": "Welp, my thesis problem is probably solved now",
@@ -163,15 +200,15 @@
       "summary": "",
       "source_name": "Hacker News",
       "source_type": "hn",
-      "hn_points": 129,
-      "score": 26,
+      "hn_points": 229,
+      "score": 29,
       "category": "other",
       "keywords": [
         "Claude",
         "elliptic curves",
         "cryptography"
       ],
-      "rank": 9
+      "rank": 11
     }
   ]
 }
